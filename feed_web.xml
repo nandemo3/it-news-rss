@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_web.xml</link>
     <description>Web・フロントエンド開発の最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 28 Nov 2026 04:37:26 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 03:35:40 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_web.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>Leanで安全制約を書くと、ハザード候補がビルドエラーとして見つかる</title>
-      <link>https://zenn.dev/kokeshim0chi/articles/lean-safety-constraint-build-error</link>
-      <description>Google の『Site Reliability Engineering』第2版に、「Safety Engineering for SRE with STPA and CAST」という章が加わりました。STAMP/STPA はシステム安全工学から生まれた考え方と分析手法で、Google では202…</description>
-      <pubDate>Sat, 28 Nov 2026 04:37:26 GMT</pubDate>
-      <guid isPermaLink="true">https://zenn.dev/kokeshim0chi/articles/lean-safety-constraint-build-error</guid>
+      <title>Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする</title>
+      <link>https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check</link>
+      <description>AI に仕事を任せると、確認が増える。「この文を送っていいですか」「この変更を取り込んでいいですか」。1 つずつは正しい確認でも、数が増えると全部を読むのがつらくなる。私の手元では、ある 3 作業日 (私が仕事をした日で 3 日) に AI からの確認が 180 回あり、答えられたのは 97 回だっ…</description>
+      <pubDate>Sun, 29 Nov 2026 03:35:40 GMT</pubDate>
+      <guid isPermaLink="true">https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check</guid>
       <category>Web</category>
     </item>
   </channel>
