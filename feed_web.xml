@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_web.xml</link>
     <description>Web・フロントエンド開発の最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 29 Nov 2026 03:35:40 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 04:02:57 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_web.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする</title>
-      <link>https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check</link>
-      <description>AI に仕事を任せると、確認が増える。「この文を送っていいですか」「この変更を取り込んでいいですか」。1 つずつは正しい確認でも、数が増えると全部を読むのがつらくなる。私の手元では、ある 3 作業日 (私が仕事をした日で 3 日) に AI からの確認が 180 回あり、答えられたのは 97 回だっ…</description>
-      <pubDate>Sun, 29 Nov 2026 03:35:40 GMT</pubDate>
-      <guid isPermaLink="true">https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check</guid>
+      <title>作って学ぶ Void のしくみ</title>
+      <link>https://zenn.dev/morinokami/books/how-void-works</link>
+      <description>Void は、Vite を土台にした Cloudflare Workers 向けのフルスタックフレームワークです。本書では、Void のコアとなるしくみだけをもつ小さなフレームワーク chibivoid を、手を動かしながらゼロから作り、Void の便利さの裏側で何が起きているのかについて学びます。</description>
+      <pubDate>Mon, 30 Nov 2026 04:02:57 GMT</pubDate>
+      <guid isPermaLink="true">https://zenn.dev/morinokami/books/how-void-works</guid>
       <category>Web</category>
     </item>
   </channel>

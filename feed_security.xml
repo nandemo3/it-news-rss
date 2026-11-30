@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_security.xml</link>
     <description>セキュリティの最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 29 Nov 2026 03:35:57 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 04:03:13 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_security.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>「ESX」「vCenter」などVMware製品に23件の脆弱性</title>
-      <link>https://www.security-next.com/193422</link>
-      <description>Broadcomは、「VMware ESX」や「VMware vCenter」など複数製品に関するセキュリティアドバイザリを公開した。「クリティカル」とされる脆弱性も複数含まれる。</description>
-      <pubDate>Sun, 29 Nov 2026 03:35:57 GMT</pubDate>
-      <guid isPermaLink="true">https://www.security-next.com/193422</guid>
+      <title>「Drupal」や「GeoServer」の脆弱性悪用に注意喚起 - 米当局</title>
+      <link>https://www.security-next.com/193502</link>
+      <description>コンテンツマネジメントシステム「Drupal」や地理空間情報の配信サーバ「GeoServer」の脆弱性がサイバー攻撃に悪用されていることを受け、米当局は注意喚起を行った。</description>
+      <pubDate>Mon, 30 Nov 2026 04:03:13 GMT</pubDate>
+      <guid isPermaLink="true">https://www.security-next.com/193502</guid>
       <category>セキュリティ</category>
     </item>
   </channel>

@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_backend.xml</link>
     <description>バックエンド・インフラの最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 29 Nov 2026 03:35:56 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 04:03:13 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_backend.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>Google Cloud、医療向け「Gemini for healthcare」をプレビュー提供</title>
-      <link>https://codezine.jp/article/detail/30506</link>
-      <description></description>
-      <pubDate>Sun, 29 Nov 2026 03:35:56 GMT</pubDate>
-      <guid isPermaLink="true">https://codezine.jp/article/detail/30506</guid>
+      <title>登録数は「定着」ではない──ユーザーが価値に出会うまでを測るプロダクトアダプション</title>
+      <link>https://codezine.jp/article/detail/29950</link>
+      <description>ユーザー登録数が伸びていても、それだけでプロダクトが使われ続けるとは限りません。ユーザーがプロダクトに価値を見出し、利用が習慣として定着していく過程が「プロダクトアダプション」です。本稿では、ロジャーズのイノベーション普及理論とムーアの「キャズム」をもとに5つのユーザータイプを整理したうえで、価値実…</description>
+      <pubDate>Mon, 30 Nov 2026 04:03:13 GMT</pubDate>
+      <guid isPermaLink="true">https://codezine.jp/article/detail/29950</guid>
       <category>バックエンド</category>
     </item>
   </channel>

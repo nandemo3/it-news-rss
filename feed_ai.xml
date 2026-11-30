@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_ai.xml</link>
     <description>AI・機械学習の最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 29 Nov 2026 03:35:40 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 04:02:57 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_ai.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方</title>
-      <link>https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html</link>
-      <description>多くの企業で日常業務に使われているExcel。一方、Excelに依存した業務の進め方やデータ管理が、DXやAI活用の障壁にもなることもあります。なぜ企業はExcelへの依存から抜け出せないのか。業務改革を進めた企業は、現場の反発や既存の業務慣行をどう乗り越えたのか。調査結果や企業事例から、その課題と…</description>
-      <pubDate>Sun, 29 Nov 2026 03:35:40 GMT</pubDate>
-      <guid isPermaLink="true">https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html</guid>
+      <title>キオクシアはなぜ、NVIDIAと手を組んだ？　そこまでして解決したい「AIシステムの課題」とは</title>
+      <link>https://www.itmedia.co.jp/business/articles/2611/30/news053.html</link>
+      <description>キオクシアは11月26日、NVIDIAと手を組んで「AIシステムが抱える課題」の解決に取り組むと発表した。キオクシアの高性能SSDをどう生かそうとしているのか。</description>
+      <pubDate>Mon, 30 Nov 2026 04:02:57 GMT</pubDate>
+      <guid isPermaLink="true">https://www.itmedia.co.jp/business/articles/2611/30/news053.html</guid>
       <category>AI</category>
     </item>
   </channel>
