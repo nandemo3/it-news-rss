@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_security.xml</link>
     <description>セキュリティの最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 30 Nov 2026 04:03:13 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 11:37:58 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_security.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>「Drupal」や「GeoServer」の脆弱性悪用に注意喚起 - 米当局</title>
-      <link>https://www.security-next.com/193502</link>
-      <description>コンテンツマネジメントシステム「Drupal」や地理空間情報の配信サーバ「GeoServer」の脆弱性がサイバー攻撃に悪用されていることを受け、米当局は注意喚起を行った。</description>
-      <pubDate>Mon, 30 Nov 2026 04:03:13 GMT</pubDate>
-      <guid isPermaLink="true">https://www.security-next.com/193502</guid>
+      <title>「Movable Type」に深刻な脆弱性 - すでに攻撃も</title>
+      <link>https://www.security-next.com/193580</link>
+      <description>シックス・アパートが提供するコンテンツマネジメントシステムの「Movable Type」に深刻な脆弱性が明らかとなった。すでに脆弱性を悪用した攻撃が観測されている。</description>
+      <pubDate>Tue, 01 Dec 2026 11:37:58 GMT</pubDate>
+      <guid isPermaLink="true">https://www.security-next.com/193580</guid>
       <category>セキュリティ</category>
     </item>
   </channel>
