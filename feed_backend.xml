@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_backend.xml</link>
     <description>バックエンド・インフラの最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 11:37:57 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 18:04:30 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_backend.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>Relic、新規事業開発のAI基盤「INNOVATION AI」を始動。アイデア創出から顧客検証まで3製品を束ねる</title>
-      <link>https://codezine.jp/article/detail/30539</link>
+      <title>Azure Developer CLI、Microsoft Foundry拡張機能が一般提供に</title>
+      <link>https://codezine.jp/article/detail/30546</link>
       <description></description>
-      <pubDate>Tue, 01 Dec 2026 11:37:57 GMT</pubDate>
-      <guid isPermaLink="true">https://codezine.jp/article/detail/30539</guid>
+      <pubDate>Wed, 02 Dec 2026 18:04:30 GMT</pubDate>
+      <guid isPermaLink="true">https://codezine.jp/article/detail/30546</guid>
       <category>バックエンド</category>
     </item>
   </channel>

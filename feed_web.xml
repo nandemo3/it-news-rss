@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_web.xml</link>
     <description>Web・フロントエンド開発の最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 11:37:41 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 18:04:14 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_web.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>3D Gaussian Splatting の学習アルゴリズムを理解する</title>
-      <link>https://zenn.dev/abist_inno/articles/f37b3e90678e05</link>
-      <description>今回、Rust と wgpu を使用して、複数の撮影画像から 3DGS データを生成するアプリケーションを開発しました。 以前の記事3D Gaussian Splatting ビューワを作るでは、学習済みの Gaussian を読み込み、描画するまでの仕組みを解説しました。 この記事では、今回開発し…</description>
-      <pubDate>Tue, 01 Dec 2026 11:37:41 GMT</pubDate>
-      <guid isPermaLink="true">https://zenn.dev/abist_inno/articles/f37b3e90678e05</guid>
+      <title>2000件のリグレッションテストを捨てて、パターン網羅型からユーザーストーリーベースへ</title>
+      <link>https://zenn.dev/bitkey_dev/articles/14e14a3f223874</link>
+      <description>ビットキーで workhub の開発プロセス改善に取り組んでいる takumi_sakao です。 E2Eテストを軸に、テスト結果を可視化して改善につなげる仕組みをつくったり、変更の影響範囲を確認・検証を実施しています。 2025年11月にQAからSETに転身しました。開発経験はほぼゼロの状態からの…</description>
+      <pubDate>Wed, 02 Dec 2026 18:04:14 GMT</pubDate>
+      <guid isPermaLink="true">https://zenn.dev/bitkey_dev/articles/14e14a3f223874</guid>
       <category>Web</category>
     </item>
   </channel>

@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_security.xml</link>
     <description>セキュリティの最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 01 Dec 2026 11:37:58 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 18:04:30 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_security.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>「Movable Type」に深刻な脆弱性 - すでに攻撃も</title>
-      <link>https://www.security-next.com/193580</link>
-      <description>シックス・アパートが提供するコンテンツマネジメントシステムの「Movable Type」に深刻な脆弱性が明らかとなった。すでに脆弱性を悪用した攻撃が観測されている。</description>
-      <pubDate>Tue, 01 Dec 2026 11:37:58 GMT</pubDate>
-      <guid isPermaLink="true">https://www.security-next.com/193580</guid>
+      <title>「HPE Networking COP」に複数の脆弱性 - クリティカルが12件</title>
+      <link>https://www.security-next.com/193627</link>
+      <description>Hewlett Packard Enterprise（HPE）が提供するネットワーク管理製品「HPE Networking Central On-Premises（COP）」に深刻な脆弱性が明らかとなった。修正版を提供している。</description>
+      <pubDate>Wed, 02 Dec 2026 18:04:30 GMT</pubDate>
+      <guid isPermaLink="true">https://www.security-next.com/193627</guid>
       <category>セキュリティ</category>
     </item>
   </channel>
