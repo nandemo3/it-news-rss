@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_security.xml</link>
     <description>セキュリティの最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 18:04:30 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 22:01:44 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_security.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>「HPE Networking COP」に複数の脆弱性 - クリティカルが12件</title>
-      <link>https://www.security-next.com/193627</link>
-      <description>Hewlett Packard Enterprise（HPE）が提供するネットワーク管理製品「HPE Networking Central On-Premises（COP）」に深刻な脆弱性が明らかとなった。修正版を提供している。</description>
-      <pubDate>Wed, 02 Dec 2026 18:04:30 GMT</pubDate>
-      <guid isPermaLink="true">https://www.security-next.com/193627</guid>
+      <title>AI自動化でサイバー攻撃が高速大規模化 - 米当局が警鐘</title>
+      <link>https://www.security-next.com/193679</link>
+      <description>米サイバーセキュリティインフラストラクチャセキュリティ庁（CISA）は、「AIエージェント」を活用したサイバー攻撃について注意喚起を行った。攻撃手法などは従来と大きく変わらないものの、攻撃が大幅に高速化、大規模化しており、多層防御やインシデント対応を求めている。</description>
+      <pubDate>Thu, 03 Dec 2026 22:01:44 GMT</pubDate>
+      <guid isPermaLink="true">https://www.security-next.com/193679</guid>
       <category>セキュリティ</category>
     </item>
   </channel>

@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_backend.xml</link>
     <description>バックエンド・インフラの最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 02 Dec 2026 18:04:30 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 22:01:43 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_backend.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>Azure Developer CLI、Microsoft Foundry拡張機能が一般提供に</title>
-      <link>https://codezine.jp/article/detail/30546</link>
-      <description></description>
-      <pubDate>Wed, 02 Dec 2026 18:04:30 GMT</pubDate>
-      <guid isPermaLink="true">https://codezine.jp/article/detail/30546</guid>
+      <title>AMDがAI戦略を説明、最大300Bのモデルをローカルで動かすRyzen AI PRO Maxや、AIエージェントによるROCm最適化を紹介</title>
+      <link>https://codezine.jp/article/detail/30570</link>
+      <description>日本AMDは12月1日、「ADVANCING AI WORLD TOUR JAPAN 2026」の会場でメディア向けのラウンドテーブルを開き、ローカルAI、フィジカルAI、エンタープライズAI、ラックスケールAIの取り組みを説明した。ソフトウェア開発者に関わる点として、ローカルで動かせるモデルの規模…</description>
+      <pubDate>Thu, 03 Dec 2026 22:01:43 GMT</pubDate>
+      <guid isPermaLink="true">https://codezine.jp/article/detail/30570</guid>
       <category>バックエンド</category>
     </item>
   </channel>
