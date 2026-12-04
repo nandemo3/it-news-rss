@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_ai.xml</link>
     <description>AI・機械学習の最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 22:01:27 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 11:28:30 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_ai.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>OpenAI、常時稼働エージェント「dots」をPlusプランに提供拡大</title>
-      <link>https://www.itmedia.co.jp/aiplus/article/2612/03/2000003671/</link>
-      <description>OpenAIは常時稼働エージェント機能「dots」を「Plus」「Pro」「Business」「Enterprise」プランユーザーが利用可能になったと発表した。</description>
-      <pubDate>Thu, 03 Dec 2026 22:01:27 GMT</pubDate>
-      <guid isPermaLink="true">https://www.itmedia.co.jp/aiplus/article/2612/03/2000003671/</guid>
+      <title>「Qwen4-35B-A3B」登場　約1/3サイズでQwen3.8-Flash-Nextと同等性能うたう</title>
+      <link>https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/</link>
+      <description>Alibaba Cloudは新たなAIモデル「Qwen4-35B-A3B」のウェイトを「Apache 2.0」ライセンスで公開した。</description>
+      <pubDate>Fri, 04 Dec 2026 11:28:30 GMT</pubDate>
+      <guid isPermaLink="true">https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/</guid>
       <category>AI</category>
     </item>
   </channel>

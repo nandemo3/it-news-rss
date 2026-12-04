@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_security.xml</link>
     <description>セキュリティの最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 03 Dec 2026 22:01:44 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 11:28:47 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_security.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>AI自動化でサイバー攻撃が高速大規模化 - 米当局が警鐘</title>
-      <link>https://www.security-next.com/193679</link>
-      <description>米サイバーセキュリティインフラストラクチャセキュリティ庁（CISA）は、「AIエージェント」を活用したサイバー攻撃について注意喚起を行った。攻撃手法などは従来と大きく変わらないものの、攻撃が大幅に高速化、大規模化しており、多層防御やインシデント対応を求めている。</description>
-      <pubDate>Thu, 03 Dec 2026 22:01:44 GMT</pubDate>
-      <guid isPermaLink="true">https://www.security-next.com/193679</guid>
+      <title>Acronisのバックアップ製品に脆弱性 - 標的型攻撃で悪用も</title>
+      <link>https://www.security-next.com/193746</link>
+      <description>Acronisがウェブホスティング環境向けに提供するバックアップ製品に脆弱性が明らかとなった。すでに標的型攻撃で悪用されている。</description>
+      <pubDate>Fri, 04 Dec 2026 11:28:47 GMT</pubDate>
+      <guid isPermaLink="true">https://www.security-next.com/193746</guid>
       <category>セキュリティ</category>
     </item>
   </channel>
