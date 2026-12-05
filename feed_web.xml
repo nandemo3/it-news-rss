@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_web.xml</link>
     <description>Web・フロントエンド開発の最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 11:28:30 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 04:09:18 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_web.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>GitHub Actions の cron が7時間遅れたのでCloudflare Workers から起動するようにした</title>
-      <link>https://zenn.dev/fusic/articles/36d293c5202806</link>
-      <description>Xに作品の紹介を投稿していたのですが、毎回自分で紹介文を書き画像も作っていて正直めんどうだったので自動化することにしました。 いまは1日2回、定時に投稿するbotとして動いています。流れはこんな感じです。 12:00に下書き（紹介文と画像）を作ってSlackに「確認してください」と送る 確認してOK…</description>
-      <pubDate>Fri, 04 Dec 2026 11:28:30 GMT</pubDate>
-      <guid isPermaLink="true">https://zenn.dev/fusic/articles/36d293c5202806</guid>
+      <title>コーディングエージェントのハーネスは自作せよ（このように）</title>
+      <link>https://zenn.dev/finatext/articles/5f8e8dc8a4bc41</link>
+      <description>ナウキャストCTOの隅田です。 コーディングエージェント周りで面白いトピックが社内にたくさんあり、何とか時間を確保して発信していかねばと思っています。いいね&amp;ブクマしてもらえると私が発信に時間を使う理由がちゃんと出来るので、面白いと思って頂ければ是非お願いします！ 余談ですが、テックブログの執筆スタ…</description>
+      <pubDate>Sat, 05 Dec 2026 04:09:18 GMT</pubDate>
+      <guid isPermaLink="true">https://zenn.dev/finatext/articles/5f8e8dc8a4bc41</guid>
       <category>Web</category>
     </item>
   </channel>

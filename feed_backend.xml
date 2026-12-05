@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_backend.xml</link>
     <description>バックエンド・インフラの最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 11:28:47 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 04:09:34 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_backend.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>「プロダクトマネージャー Advent Calendar 2026」開幕、AI時代のチーム開発や役割変化など実務の知見を日替わり公開</title>
-      <link>https://codezine.jp/article/detail/30599</link>
+      <title>Hugging Face、100万トークン対応の「Qwen4-35B-A3B」公開を発表</title>
+      <link>https://codezine.jp/article/detail/30584</link>
       <description></description>
-      <pubDate>Fri, 04 Dec 2026 11:28:47 GMT</pubDate>
-      <guid isPermaLink="true">https://codezine.jp/article/detail/30599</guid>
+      <pubDate>Sat, 05 Dec 2026 04:09:34 GMT</pubDate>
+      <guid isPermaLink="true">https://codezine.jp/article/detail/30584</guid>
       <category>バックエンド</category>
     </item>
   </channel>
