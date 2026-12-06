@@ -5,7 +5,7 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_security.xml</link>
     <description>セキュリティの最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 05 Dec 2026 04:09:34 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 03:45:34 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_security.xml" rel="self" type="application/rss+xml"/>
 
@@ -13,7 +13,7 @@
       <title>Acronisのバックアップ製品に脆弱性 - 標的型攻撃で悪用も</title>
       <link>https://www.security-next.com/193746</link>
       <description>Acronisがウェブホスティング環境向けに提供するバックアップ製品に脆弱性が明らかとなった。すでに標的型攻撃で悪用されている。</description>
-      <pubDate>Sat, 05 Dec 2026 04:09:34 GMT</pubDate>
+      <pubDate>Sun, 06 Dec 2026 03:45:34 GMT</pubDate>
       <guid isPermaLink="true">https://www.security-next.com/193746</guid>
       <category>セキュリティ</category>
     </item>

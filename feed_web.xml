@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_web.xml</link>
     <description>Web・フロントエンド開発の最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 05 Dec 2026 04:09:18 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 03:45:17 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_web.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>コーディングエージェントのハーネスは自作せよ（このように）</title>
-      <link>https://zenn.dev/finatext/articles/5f8e8dc8a4bc41</link>
-      <description>ナウキャストCTOの隅田です。 コーディングエージェント周りで面白いトピックが社内にたくさんあり、何とか時間を確保して発信していかねばと思っています。いいね&amp;ブクマしてもらえると私が発信に時間を使う理由がちゃんと出来るので、面白いと思って頂ければ是非お願いします！ 余談ですが、テックブログの執筆スタ…</description>
-      <pubDate>Sat, 05 Dec 2026 04:09:18 GMT</pubDate>
-      <guid isPermaLink="true">https://zenn.dev/finatext/articles/5f8e8dc8a4bc41</guid>
+      <title>Functional Vertical Slice Architecture というフロントエンドアーキテクチャのすすめ</title>
+      <link>https://zenn.dev/imaimai17468/articles/c786a7991bc272</link>
+      <description>Reactをはじめとする現代のWebフロントエンドでは、宣言的なUI、状態管理の抽象化、サーバーサイドレンダリング、非同期処理の宣言的な制御など、アプリケーション開発者が直接記述する命令的な処理を減らす仕組みが発展してきました。 一方で、アプリケーションそのもののアーキテクチャについては、依然として…</description>
+      <pubDate>Sun, 06 Dec 2026 03:45:17 GMT</pubDate>
+      <guid isPermaLink="true">https://zenn.dev/imaimai17468/articles/c786a7991bc272</guid>
       <category>Web</category>
     </item>
   </channel>

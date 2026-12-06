@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_backend.xml</link>
     <description>バックエンド・インフラの最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 05 Dec 2026 04:09:34 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 03:45:34 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_backend.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>Hugging Face、100万トークン対応の「Qwen4-35B-A3B」公開を発表</title>
-      <link>https://codezine.jp/article/detail/30584</link>
+      <title>AmazonやAnthropicなど9社、耐量子計算機暗号への移行を支持する共同声明を発表</title>
+      <link>https://codezine.jp/article/detail/30587</link>
       <description></description>
-      <pubDate>Sat, 05 Dec 2026 04:09:34 GMT</pubDate>
-      <guid isPermaLink="true">https://codezine.jp/article/detail/30584</guid>
+      <pubDate>Sun, 06 Dec 2026 03:45:34 GMT</pubDate>
+      <guid isPermaLink="true">https://codezine.jp/article/detail/30587</guid>
       <category>バックエンド</category>
     </item>
   </channel>
