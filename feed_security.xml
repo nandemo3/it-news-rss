@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_security.xml</link>
     <description>セキュリティの最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 06 Dec 2026 03:45:34 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 04:06:59 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_security.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>Acronisのバックアップ製品に脆弱性 - 標的型攻撃で悪用も</title>
-      <link>https://www.security-next.com/193746</link>
-      <description>Acronisがウェブホスティング環境向けに提供するバックアップ製品に脆弱性が明らかとなった。すでに標的型攻撃で悪用されている。</description>
-      <pubDate>Sun, 06 Dec 2026 03:45:34 GMT</pubDate>
-      <guid isPermaLink="true">https://www.security-next.com/193746</guid>
+      <title>「Exchange Server」にゼロデイ脆弱性 - 修正プログラムを準備</title>
+      <link>https://www.security-next.com/193839</link>
+      <description>マイクロソフトのメールサーバ製品「Exchange Server」に脆弱性が明らかとなった。ゼロデイ攻撃が検出されており、同社はセキュリティアップデートの準備を進めるとともに緩和策をアナウンスしている。</description>
+      <pubDate>Mon, 07 Dec 2026 04:06:59 GMT</pubDate>
+      <guid isPermaLink="true">https://www.security-next.com/193839</guid>
       <category>セキュリティ</category>
     </item>
   </channel>
