@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_web.xml</link>
     <description>Web・フロントエンド開発の最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 07:32:40 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 11:10:02 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_web.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>QuintとLeanで生成コードを決定論的に収束させる方法</title>
-      <link>https://zenn.dev/j5ik2o/articles/42b724a8f7b533</link>
-      <description>本稿は、QuintやLeanの個別の書き方や細かい形式手法のノウハウを解説する記事ではない。扱うのは、本質的に確率的（非決定論的）なAIエージェントによる開発において、形式手法をどう組み合わせて生成コードを正しい実装へ決定論的に収束させるかという開発の戦略・全体設計である。 あいまいな自然言語の要求…</description>
-      <pubDate>Wed, 09 Dec 2026 07:32:40 GMT</pubDate>
-      <guid isPermaLink="true">https://zenn.dev/j5ik2o/articles/42b724a8f7b533</guid>
+      <title>生成AIを使ってちゃんとテックブログを書く</title>
+      <link>https://zenn.dev/levtech/articles/how-to-write-zenn-at-2026-11</link>
+      <description>この記事はレバテック開発部Advent Calendar 2026 10日目の記事です。 こんにちは、LT開発部のもりたです。Software Design誌での連載をやっております。 といいつつ連載はもう終盤。今年はこの雑誌連載を含め一年ず〜っと何かしらの文章を書いていました。執筆にはもちろん生成…</description>
+      <pubDate>Thu, 10 Dec 2026 11:10:02 GMT</pubDate>
+      <guid isPermaLink="true">https://zenn.dev/levtech/articles/how-to-write-zenn-at-2026-11</guid>
       <category>Web</category>
     </item>
   </channel>
