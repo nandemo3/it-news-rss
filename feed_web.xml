@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_web.xml</link>
     <description>Web・フロントエンド開発の最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 10 Dec 2026 11:10:02 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:57:32 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_web.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>生成AIを使ってちゃんとテックブログを書く</title>
-      <link>https://zenn.dev/levtech/articles/how-to-write-zenn-at-2026-11</link>
-      <description>この記事はレバテック開発部Advent Calendar 2026 10日目の記事です。 こんにちは、LT開発部のもりたです。Software Design誌での連載をやっております。 といいつつ連載はもう終盤。今年はこの雑誌連載を含め一年ず〜っと何かしらの文章を書いていました。執筆にはもちろん生成…</description>
-      <pubDate>Thu, 10 Dec 2026 11:10:02 GMT</pubDate>
-      <guid isPermaLink="true">https://zenn.dev/levtech/articles/how-to-write-zenn-at-2026-11</guid>
+      <title>iOS開発におけるSoftware Factory の実現に向けてIntegration Test を拡充させる</title>
+      <link>https://zenn.dev/kauche/articles/1f9c1f993164ee</link>
+      <description>この記事は カウシェ (Part 2) Advent Calendar 2026 の 11 日目の記事です。 こんにちは、カウシェでモバイルチームのエンジニアをしている nade（@nade_kaz）です。カウシェは「野菜がもらえるお買い物アプリ」で、毎日変わるセールや、アプリの中で作物を育てると商…</description>
+      <pubDate>Fri, 11 Dec 2026 11:57:32 GMT</pubDate>
+      <guid isPermaLink="true">https://zenn.dev/kauche/articles/1f9c1f993164ee</guid>
       <category>Web</category>
     </item>
   </channel>

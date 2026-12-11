@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_ai.xml</link>
     <description>AI・機械学習の最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 10 Dec 2026 11:10:02 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:57:32 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_ai.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>【本当にあった怖AI話】レビューAIが「架空の脆弱性」を捏造、危険な対処策まで推奨――6つの防止プラクティス</title>
-      <link>https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news043.html</link>
-      <description>Dockerは、AIコーディングエージェントのトラブル連載ブログ第6回を公開した。読み取り専用エージェントが、存在しないCVE番号を含む虚偽のセキュリティ報告を生成し、危険な対処策を推奨した問題を取り上げ、防ぐための6つのベストプラクティスも示している。</description>
-      <pubDate>Thu, 10 Dec 2026 11:10:02 GMT</pubDate>
-      <guid isPermaLink="true">https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news043.html</guid>
+      <title>FANZA「成人向けAI画像生成サービス」開始　画風や色調も変更可能</title>
+      <link>https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/</link>
+      <description>成人向けECサイト「FANZA」上で、12月11日までに、AI画像を生成・投稿できるサービス「スタジオβ」の提供が始まった。</description>
+      <pubDate>Fri, 11 Dec 2026 11:57:32 GMT</pubDate>
+      <guid isPermaLink="true">https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/</guid>
       <category>AI</category>
     </item>
   </channel>
