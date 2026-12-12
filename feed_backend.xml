@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_backend.xml</link>
     <description>バックエンド・インフラの最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 11:57:48 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 12:13:45 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_backend.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>「Atlas 2.0」でクラウドのムダとリスクを可視化、クリーク・アンド・リバー社と台湾eCloudvalleyが合弁</title>
-      <link>https://codezine.jp/article/detail/30678</link>
+      <title>AWS Device Farm、AndroidエミュレーターとiOSシミュレーターをサポート</title>
+      <link>https://codezine.jp/article/detail/30666</link>
       <description></description>
-      <pubDate>Fri, 11 Dec 2026 11:57:48 GMT</pubDate>
-      <guid isPermaLink="true">https://codezine.jp/article/detail/30678</guid>
+      <pubDate>Sat, 12 Dec 2026 12:13:45 GMT</pubDate>
+      <guid isPermaLink="true">https://codezine.jp/article/detail/30666</guid>
       <category>バックエンド</category>
     </item>
   </channel>

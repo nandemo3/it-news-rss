@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_web.xml</link>
     <description>Web・フロントエンド開発の最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 11:57:32 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 12:13:29 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_web.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>iOS開発におけるSoftware Factory の実現に向けてIntegration Test を拡充させる</title>
-      <link>https://zenn.dev/kauche/articles/1f9c1f993164ee</link>
-      <description>この記事は カウシェ (Part 2) Advent Calendar 2026 の 11 日目の記事です。 こんにちは、カウシェでモバイルチームのエンジニアをしている nade（@nade_kaz）です。カウシェは「野菜がもらえるお買い物アプリ」で、毎日変わるセールや、アプリの中で作物を育てると商…</description>
-      <pubDate>Fri, 11 Dec 2026 11:57:32 GMT</pubDate>
-      <guid isPermaLink="true">https://zenn.dev/kauche/articles/1f9c1f993164ee</guid>
+      <title>コンテキストスイッチとの戦い</title>
+      <link>https://zenn.dev/s_yoshida/articles/context-switch-battle</link>
+      <description>この記事はGENDA Advent Calendar 2026の12日目の記事です。5分ほどで読めます。 今年新卒でGENDAに入社したエンジニアの吉田です。アドカレ前夜に夏休みの宿題を思い出しながらセコセコ書いてます。 普段の開発では、Claude Codeのセッションを複数並列で動かしています。…</description>
+      <pubDate>Sat, 12 Dec 2026 12:13:29 GMT</pubDate>
+      <guid isPermaLink="true">https://zenn.dev/s_yoshida/articles/context-switch-battle</guid>
       <category>Web</category>
     </item>
   </channel>

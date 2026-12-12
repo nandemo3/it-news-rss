@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_ai.xml</link>
     <description>AI・機械学習の最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 11 Dec 2026 11:57:32 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 12:13:29 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_ai.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>FANZA「成人向けAI画像生成サービス」開始　画風や色調も変更可能</title>
-      <link>https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/</link>
-      <description>成人向けECサイト「FANZA」上で、12月11日までに、AI画像を生成・投稿できるサービス「スタジオβ」の提供が始まった。</description>
-      <pubDate>Fri, 11 Dec 2026 11:57:32 GMT</pubDate>
-      <guid isPermaLink="true">https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/</guid>
+      <title>OpenAI、「GPT-6.3 Astra」リリース　動画・音声を直接理解、同料金で6.2の約3倍使える</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/12/2000003979/</link>
+      <description>OpenAIは、最上位AIモデル「GPT-6.3 Astra」を発表した。新たに動画や音声の直接理解に対応し、1日以上自律稼働できる「Persistent mode」も導入。標準速度ならChatGPTの同料金枠内で前世代比約3倍利用でき、API料金も据え置いた。コーディングや専門業務、デザインの性能…</description>
+      <pubDate>Sat, 12 Dec 2026 12:13:29 GMT</pubDate>
+      <guid isPermaLink="true">https://www.itmedia.co.jp/news/article/2612/12/2000003979/</guid>
       <category>AI</category>
     </item>
   </channel>
