@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_web.xml</link>
     <description>Web・フロントエンド開発の最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 12 Dec 2026 12:13:29 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 09:55:51 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_web.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>コンテキストスイッチとの戦い</title>
-      <link>https://zenn.dev/s_yoshida/articles/context-switch-battle</link>
-      <description>この記事はGENDA Advent Calendar 2026の12日目の記事です。5分ほどで読めます。 今年新卒でGENDAに入社したエンジニアの吉田です。アドカレ前夜に夏休みの宿題を思い出しながらセコセコ書いてます。 普段の開発では、Claude Codeのセッションを複数並列で動かしています。…</description>
-      <pubDate>Sat, 12 Dec 2026 12:13:29 GMT</pubDate>
-      <guid isPermaLink="true">https://zenn.dev/s_yoshida/articles/context-switch-battle</guid>
+      <title>[CTI] 脅威インテリジェンスの教科書を読んだ</title>
+      <link>https://zenn.dev/anri99103/articles/736d6a116beb52</link>
+      <description>『脅威インテリジェンスの教科書』（石川朝久著, 技術評論社, 2022）を読んだので感想を気ままに書く。 「教科書」の名の通り、モデル・概念・フレームワークが詳細に扱われている本だった。 読み流すには惜しく、具体事象と紐付けながら読みたくなったので、途中から黒ペンを手に取り書き込みながら読んでいた。…</description>
+      <pubDate>Sun, 13 Dec 2026 09:55:51 GMT</pubDate>
+      <guid isPermaLink="true">https://zenn.dev/anri99103/articles/736d6a116beb52</guid>
       <category>Web</category>
     </item>
   </channel>

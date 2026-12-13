@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_ai.xml</link>
     <description>AI・機械学習の最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 12 Dec 2026 12:13:29 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 09:55:50 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_ai.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>OpenAI、「GPT-6.3 Astra」リリース　動画・音声を直接理解、同料金で6.2の約3倍使える</title>
-      <link>https://www.itmedia.co.jp/news/article/2612/12/2000003979/</link>
-      <description>OpenAIは、最上位AIモデル「GPT-6.3 Astra」を発表した。新たに動画や音声の直接理解に対応し、1日以上自律稼働できる「Persistent mode」も導入。標準速度ならChatGPTの同料金枠内で前世代比約3倍利用でき、API料金も据え置いた。コーディングや専門業務、デザインの性能…</description>
-      <pubDate>Sat, 12 Dec 2026 12:13:29 GMT</pubDate>
-      <guid isPermaLink="true">https://www.itmedia.co.jp/news/article/2612/12/2000003979/</guid>
+      <title>Anthropic、AI研究自動化のリスク評価を引き上げ　RSIによる能力急加速の論文も公開</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/13/2000003981/</link>
+      <description>Anthropicは、AI研究開発の自動化に伴うリスク評価を「低」から「不確実」へ引き上げ、次期最先端モデルの事前学習を1月まで延期すると発表した。同日、同社研究者らによる経済モデルの分析も公開され、AIが後継AIを作る「再帰的自己改善」（RSI）により、2028年末までにAIの能力が急加速するとの…</description>
+      <pubDate>Sun, 13 Dec 2026 09:55:50 GMT</pubDate>
+      <guid isPermaLink="true">https://www.itmedia.co.jp/news/article/2612/13/2000003981/</guid>
       <category>AI</category>
     </item>
   </channel>
