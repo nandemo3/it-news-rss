@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_ai.xml</link>
     <description>AI・機械学習の最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 13 Dec 2026 09:55:50 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 10:34:54 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_ai.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>Anthropic、AI研究自動化のリスク評価を引き上げ　RSIによる能力急加速の論文も公開</title>
-      <link>https://www.itmedia.co.jp/news/article/2612/13/2000003981/</link>
-      <description>Anthropicは、AI研究開発の自動化に伴うリスク評価を「低」から「不確実」へ引き上げ、次期最先端モデルの事前学習を1月まで延期すると発表した。同日、同社研究者らによる経済モデルの分析も公開され、AIが後継AIを作る「再帰的自己改善」（RSI）により、2028年末までにAIの能力が急加速するとの…</description>
-      <pubDate>Sun, 13 Dec 2026 09:55:50 GMT</pubDate>
-      <guid isPermaLink="true">https://www.itmedia.co.jp/news/article/2612/13/2000003981/</guid>
+      <title>Geminiの「Gem」が廃止へ　知っておきたい移行策と、業務部門を“社内FDE”に育てる方法【無料資料】</title>
+      <link>https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news031.html</link>
+      <description>現業部門の従業員が、AIで自部署の仕組みを作れるようにするには、どうすればよいのか。「Gem」から「スキル」への移行にどう備えるか。こうした疑問に答える資料の無料提供を、AIworkerが始めた。その中身とは。</description>
+      <pubDate>Mon, 14 Dec 2026 10:34:54 GMT</pubDate>
+      <guid isPermaLink="true">https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news031.html</guid>
       <category>AI</category>
     </item>
   </channel>
