@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_web.xml</link>
     <description>Web・フロントエンド開発の最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 14 Dec 2026 10:34:54 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 16:34:11 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_web.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>あなたのおっしゃるレビューってどの手法のことかしら(令和版)</title>
-      <link>https://zenn.dev/mima_ita/articles/b2f3f1ee76fe57</link>
-      <description>昨今、AIによるコーディングが浸透するにしたがい、ソフトウェア開発プロセスにおけるレビューが議論される機会が増えてきました。 AIが実施したコーディングは人間がレビューすべきである レビューがボトルネックになっているのでレビューもAIですべきである もはや人間がコードを理解するのは無駄なので、コーデ…</description>
-      <pubDate>Mon, 14 Dec 2026 10:34:54 GMT</pubDate>
-      <guid isPermaLink="true">https://zenn.dev/mima_ita/articles/b2f3f1ee76fe57</guid>
+      <title>useEffect は経験則に頼らず「外部システムとのやり取りのパターン」に応じて使おう</title>
+      <link>https://zenn.dev/calloc134/articles/react-side-effect-patterns</link>
+      <description>皆さんこんにちは、かろっくです。 React を使っていて、useEffect の使いどころがいまいちわからないと思ったことはありませんか？ もしくは、「雰囲気で使ってるけど、どういうときに使うべきかを上手く解説できない」という人はいませんか？ それもそのはず、useEffect はそれ単体で覚える…</description>
+      <pubDate>Tue, 15 Dec 2026 16:34:11 GMT</pubDate>
+      <guid isPermaLink="true">https://zenn.dev/calloc134/articles/react-side-effect-patterns</guid>
       <category>Web</category>
     </item>
   </channel>

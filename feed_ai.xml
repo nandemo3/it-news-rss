@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_ai.xml</link>
     <description>AI・機械学習の最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 14 Dec 2026 10:34:54 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 16:34:11 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_ai.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>Geminiの「Gem」が廃止へ　知っておきたい移行策と、業務部門を“社内FDE”に育てる方法【無料資料】</title>
-      <link>https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news031.html</link>
-      <description>現業部門の従業員が、AIで自部署の仕組みを作れるようにするには、どうすればよいのか。「Gem」から「スキル」への移行にどう備えるか。こうした疑問に答える資料の無料提供を、AIworkerが始めた。その中身とは。</description>
-      <pubDate>Mon, 14 Dec 2026 10:34:54 GMT</pubDate>
-      <guid isPermaLink="true">https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news031.html</guid>
+      <title>「DeepSeek-V4.1-Flash」新バージョン登場　Huawei製GPUも併用し学習、「RSI」に向けた能力も向上</title>
+      <link>https://www.itmedia.co.jp/aiplus/article/2612/15/2000004049/</link>
+      <description>DeepSeekは、AIモデル「DeepSeek-V4.1-Flash」の新バージョン「DeepSeek-V4.1-Flash-1214」のウェイトを商用利用可能な「MITライセンス」で公開した。</description>
+      <pubDate>Tue, 15 Dec 2026 16:34:11 GMT</pubDate>
+      <guid isPermaLink="true">https://www.itmedia.co.jp/aiplus/article/2612/15/2000004049/</guid>
       <category>AI</category>
     </item>
   </channel>

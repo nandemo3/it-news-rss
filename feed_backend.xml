@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_backend.xml</link>
     <description>バックエンド・インフラの最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 14 Dec 2026 10:35:10 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 16:34:27 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_backend.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>IBMと米国商務省が各10億ドルを出資、量子チップ専業ファウンドリー「Anderon」が日本企業との協業に意欲</title>
-      <link>https://codezine.jp/article/detail/30680</link>
-      <description>日本IBMは12月11日、IBMのグループ企業で量子チップの製造を手がけるAnderonの記者説明会を開いた。AnderonはIBMと米国商務省がそれぞれ10億ドルを出資して設立した、量子チップ専業のファウンドリー（半導体の受託製造会社）だ。来日したCEOのムケシュ・カレ氏が、量子コンピューティング…</description>
-      <pubDate>Mon, 14 Dec 2026 10:35:10 GMT</pubDate>
-      <guid isPermaLink="true">https://codezine.jp/article/detail/30680</guid>
+      <title>GitHub　Copilot利用状況レポートの集計方法を修正、課金には影響なし</title>
+      <link>https://codezine.jp/article/detail/30689</link>
+      <description></description>
+      <pubDate>Tue, 15 Dec 2026 16:34:27 GMT</pubDate>
+      <guid isPermaLink="true">https://codezine.jp/article/detail/30689</guid>
       <category>バックエンド</category>
     </item>
   </channel>
