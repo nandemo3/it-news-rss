@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_security.xml</link>
     <description>セキュリティの最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 15 Dec 2026 16:34:28 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 10:08:01 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_security.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>Trellixのセキュリティ管理製品「Trellix HX Console」に深刻な脆弱性</title>
-      <link>https://www.security-next.com/194199</link>
-      <description>Trellixが提供するエンドポイントセキュリティ製品の管理コンソール「Trellix HX Console」に、深刻な脆弱性3件が明らかになった。</description>
-      <pubDate>Tue, 15 Dec 2026 16:34:28 GMT</pubDate>
-      <guid isPermaLink="true">https://www.security-next.com/194199</guid>
+      <title>「Chrome 159」で脆弱性236件を修正 - 22件がクリティカル</title>
+      <link>https://www.security-next.com/194253</link>
+      <description>Googleは、ブラウザ「Chrome 159」のセキュリティアップデートを公開した。200件以上の脆弱性に対応しており、重要度がもっとも高い「クリティカル（Critical）」とされる脆弱性は22件にのぼる。</description>
+      <pubDate>Wed, 16 Dec 2026 10:08:01 GMT</pubDate>
+      <guid isPermaLink="true">https://www.security-next.com/194253</guid>
       <category>セキュリティ</category>
     </item>
   </channel>

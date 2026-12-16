@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_ai.xml</link>
     <description>AI・機械学習の最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 15 Dec 2026 16:34:11 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 10:07:45 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_ai.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>「DeepSeek-V4.1-Flash」新バージョン登場　Huawei製GPUも併用し学習、「RSI」に向けた能力も向上</title>
-      <link>https://www.itmedia.co.jp/aiplus/article/2612/15/2000004049/</link>
-      <description>DeepSeekは、AIモデル「DeepSeek-V4.1-Flash」の新バージョン「DeepSeek-V4.1-Flash-1214」のウェイトを商用利用可能な「MITライセンス」で公開した。</description>
-      <pubDate>Tue, 15 Dec 2026 16:34:11 GMT</pubDate>
-      <guid isPermaLink="true">https://www.itmedia.co.jp/aiplus/article/2612/15/2000004049/</guid>
+      <title>AIガバナンスを整備している企業は4割止まり　Gartner調査で判明した「最大の障壁」</title>
+      <link>https://www.itmedia.co.jp/enterprise/articles/2612/16/news026.html</link>
+      <description>業務でAIを利用する組織は92％に達する一方、正式なAIガバナンスのフレームワークを整備した組織は41％にとどまることがGartnerの調査で分かった。実効性のあるガバナンスを阻む最大の障壁として、組織の44％が挙げたのは技術以外の要素だった。</description>
+      <pubDate>Wed, 16 Dec 2026 10:07:45 GMT</pubDate>
+      <guid isPermaLink="true">https://www.itmedia.co.jp/enterprise/articles/2612/16/news026.html</guid>
       <category>AI</category>
     </item>
   </channel>

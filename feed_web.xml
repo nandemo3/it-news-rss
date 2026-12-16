@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_web.xml</link>
     <description>Web・フロントエンド開発の最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 15 Dec 2026 16:34:11 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 10:07:45 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_web.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>useEffect は経験則に頼らず「外部システムとのやり取りのパターン」に応じて使おう</title>
-      <link>https://zenn.dev/calloc134/articles/react-side-effect-patterns</link>
-      <description>皆さんこんにちは、かろっくです。 React を使っていて、useEffect の使いどころがいまいちわからないと思ったことはありませんか？ もしくは、「雰囲気で使ってるけど、どういうときに使うべきかを上手く解説できない」という人はいませんか？ それもそのはず、useEffect はそれ単体で覚える…</description>
-      <pubDate>Tue, 15 Dec 2026 16:34:11 GMT</pubDate>
-      <guid isPermaLink="true">https://zenn.dev/calloc134/articles/react-side-effect-patterns</guid>
+      <title>Two-TowerモデルとElasticsearchで実現する検索結果のパーソナライズ</title>
+      <link>https://zenn.dev/dmmdata/articles/d5992a0ac55087</link>
+      <description>この記事はDMM Data Blog Advent Calendar 2026 の16日目の記事です。 データサイエンス&amp;AIグループで検索改善を担当している植田です。 私たちは検索結果のおすすめ順を改善するため、検索キーワードと作品のマッチング精度の向上や、ユーザーの好みに応じた表示順のパーソナラ…</description>
+      <pubDate>Wed, 16 Dec 2026 10:07:45 GMT</pubDate>
+      <guid isPermaLink="true">https://zenn.dev/dmmdata/articles/d5992a0ac55087</guid>
       <category>Web</category>
     </item>
   </channel>

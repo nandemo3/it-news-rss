@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_backend.xml</link>
     <description>バックエンド・インフラの最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 15 Dec 2026 16:34:27 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 10:08:01 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_backend.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>GitHub　Copilot利用状況レポートの集計方法を修正、課金には影響なし</title>
-      <link>https://codezine.jp/article/detail/30689</link>
+      <title>BtoB経営者がUI/UX投資を承認する決め手は「回収の見通し」、Engineerforceが意識調査</title>
+      <link>https://codezine.jp/article/detail/30720</link>
       <description></description>
-      <pubDate>Tue, 15 Dec 2026 16:34:27 GMT</pubDate>
-      <guid isPermaLink="true">https://codezine.jp/article/detail/30689</guid>
+      <pubDate>Wed, 16 Dec 2026 10:08:01 GMT</pubDate>
+      <guid isPermaLink="true">https://codezine.jp/article/detail/30720</guid>
       <category>バックエンド</category>
     </item>
   </channel>
