@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_ai.xml</link>
     <description>AI・機械学習の最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 10:07:45 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 03:06:56 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_ai.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>AIガバナンスを整備している企業は4割止まり　Gartner調査で判明した「最大の障壁」</title>
-      <link>https://www.itmedia.co.jp/enterprise/articles/2612/16/news026.html</link>
-      <description>業務でAIを利用する組織は92％に達する一方、正式なAIガバナンスのフレームワークを整備した組織は41％にとどまることがGartnerの調査で分かった。実効性のあるガバナンスを阻む最大の障壁として、組織の44％が挙げたのは技術以外の要素だった。</description>
-      <pubDate>Wed, 16 Dec 2026 10:07:45 GMT</pubDate>
-      <guid isPermaLink="true">https://www.itmedia.co.jp/enterprise/articles/2612/16/news026.html</guid>
+      <title>ChatGPTに「PayPayプラグイン」　会話に合わせてPayPayクーポン提案、ワンタップで獲得</title>
+      <link>https://www.itmedia.co.jp/aiplus/article/2612/17/2000004122/</link>
+      <description>例えば「渋谷でランチ」と相談すれば、渋谷周辺でランチに使えるPayPayクーポンがあれば表示する。PayPayアカウントと連携していればタップするだけで獲得できる。</description>
+      <pubDate>Thu, 17 Dec 2026 03:06:56 GMT</pubDate>
+      <guid isPermaLink="true">https://www.itmedia.co.jp/aiplus/article/2612/17/2000004122/</guid>
       <category>AI</category>
     </item>
   </channel>

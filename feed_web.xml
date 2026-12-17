@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_web.xml</link>
     <description>Web・フロントエンド開発の最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 10:07:45 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 03:06:56 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_web.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>Two-TowerモデルとElasticsearchで実現する検索結果のパーソナライズ</title>
-      <link>https://zenn.dev/dmmdata/articles/d5992a0ac55087</link>
-      <description>この記事はDMM Data Blog Advent Calendar 2026 の16日目の記事です。 データサイエンス&amp;AIグループで検索改善を担当している植田です。 私たちは検索結果のおすすめ順を改善するため、検索キーワードと作品のマッチング精度の向上や、ユーザーの好みに応じた表示順のパーソナラ…</description>
-      <pubDate>Wed, 16 Dec 2026 10:07:45 GMT</pubDate>
-      <guid isPermaLink="true">https://zenn.dev/dmmdata/articles/d5992a0ac55087</guid>
+      <title>平成13年生まれの僕が、赤ちゃんの時にChatGPTを作るなら</title>
+      <link>https://zenn.dev/bocek/articles/037e2b8c79b53c</link>
+      <description>この記事は 株式会社Bocek Advent Calendar 2026 の17日目の記事です。 僕は平成13年、西暦でいうと2001年生まれです。最近はClaude・Codexに任せきりで、自分でコードを書くことすら減りました。そんな中でふと、僕が赤ちゃんだった頃のエンジニアはどうやってWebサー…</description>
+      <pubDate>Thu, 17 Dec 2026 03:06:56 GMT</pubDate>
+      <guid isPermaLink="true">https://zenn.dev/bocek/articles/037e2b8c79b53c</guid>
       <category>Web</category>
     </item>
   </channel>

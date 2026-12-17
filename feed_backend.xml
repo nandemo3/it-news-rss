@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_backend.xml</link>
     <description>バックエンド・インフラの最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 16 Dec 2026 10:08:01 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 03:07:12 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_backend.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>BtoB経営者がUI/UX投資を承認する決め手は「回収の見通し」、Engineerforceが意識調査</title>
-      <link>https://codezine.jp/article/detail/30720</link>
+      <title>Google Workspace、ログイベントのネストフィルタを対象データソース全体に拡大</title>
+      <link>https://codezine.jp/article/detail/30714</link>
       <description></description>
-      <pubDate>Wed, 16 Dec 2026 10:08:01 GMT</pubDate>
-      <guid isPermaLink="true">https://codezine.jp/article/detail/30720</guid>
+      <pubDate>Thu, 17 Dec 2026 03:07:12 GMT</pubDate>
+      <guid isPermaLink="true">https://codezine.jp/article/detail/30714</guid>
       <category>バックエンド</category>
     </item>
   </channel>
