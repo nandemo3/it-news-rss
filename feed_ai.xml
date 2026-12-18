@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_ai.xml</link>
     <description>AI・機械学習の最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 03:06:56 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:59:52 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_ai.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>ChatGPTに「PayPayプラグイン」　会話に合わせてPayPayクーポン提案、ワンタップで獲得</title>
-      <link>https://www.itmedia.co.jp/aiplus/article/2612/17/2000004122/</link>
-      <description>例えば「渋谷でランチ」と相談すれば、渋谷周辺でランチに使えるPayPayクーポンがあれば表示する。PayPayアカウントと連携していればタップするだけで獲得できる。</description>
-      <pubDate>Thu, 17 Dec 2026 03:06:56 GMT</pubDate>
-      <guid isPermaLink="true">https://www.itmedia.co.jp/aiplus/article/2612/17/2000004122/</guid>
+      <title>Museと“ビデオ通話”できる「ボイスモード」日本で開始　「爽やかな自転車」など21種の声が選べる</title>
+      <link>https://www.itmedia.co.jp/aiplus/article/2612/18/2000004175/</link>
+      <description>Museアプリの画面右上の電話アイコンをタップすると、Museとリアルタイムで音声対話でき、会話に応じてMuseの“表情”も変化する。</description>
+      <pubDate>Fri, 18 Dec 2026 01:59:52 GMT</pubDate>
+      <guid isPermaLink="true">https://www.itmedia.co.jp/aiplus/article/2612/18/2000004175/</guid>
       <category>AI</category>
     </item>
   </channel>

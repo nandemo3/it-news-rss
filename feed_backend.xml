@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_backend.xml</link>
     <description>バックエンド・インフラの最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 03:07:12 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 02:00:08 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_backend.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>Google Workspace、ログイベントのネストフィルタを対象データソース全体に拡大</title>
-      <link>https://codezine.jp/article/detail/30714</link>
-      <description></description>
-      <pubDate>Thu, 17 Dec 2026 03:07:12 GMT</pubDate>
-      <guid isPermaLink="true">https://codezine.jp/article/detail/30714</guid>
+      <title>作るのが速いなら、確かめるのは後でいいのか。大阪PMフィッシュボウルで割れた「人に残る仕事」【後編】</title>
+      <link>https://codezine.jp/article/detail/30655</link>
+      <description>内側の円で話す人が入れ替わり、外側の参加者はSlackで同時に考えを書き込む。12月10日の「大阪PMフィッシュボウル」は、AI時代のプロダクトづくりの面白さを問う対話の場だった。前編では、作り直しが安くなった代わりに説明のコストが重くなったという声まで追った。後編では、AIで「やれるのにやらない」…</description>
+      <pubDate>Fri, 18 Dec 2026 02:00:08 GMT</pubDate>
+      <guid isPermaLink="true">https://codezine.jp/article/detail/30655</guid>
       <category>バックエンド</category>
     </item>
   </channel>

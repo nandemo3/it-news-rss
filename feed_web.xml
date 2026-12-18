@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_web.xml</link>
     <description>Web・フロントエンド開発の最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 03:06:56 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:59:52 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_web.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>平成13年生まれの僕が、赤ちゃんの時にChatGPTを作るなら</title>
-      <link>https://zenn.dev/bocek/articles/037e2b8c79b53c</link>
-      <description>この記事は 株式会社Bocek Advent Calendar 2026 の17日目の記事です。 僕は平成13年、西暦でいうと2001年生まれです。最近はClaude・Codexに任せきりで、自分でコードを書くことすら減りました。そんな中でふと、僕が赤ちゃんだった頃のエンジニアはどうやってWebサー…</description>
-      <pubDate>Thu, 17 Dec 2026 03:06:56 GMT</pubDate>
-      <guid isPermaLink="true">https://zenn.dev/bocek/articles/037e2b8c79b53c</guid>
+      <title>Revitを使わずに、IFCをPythonで読んで設備の部材を数えてみる</title>
+      <link>https://zenn.dev/hitomi_mep/articles/ifc-python-mep-quantity</link>
+      <description>建築設備の設計をしています。積算では、ダクトや配管の長さ、吹出口やバルブの個数を図面から拾います。最近はBIMで設計する案件も増えてきて、「モデルがあるなら数量はそこから出せないのかな」と思うようになりました。 ただ、私はRevitを使ったことがありません。普段の作図はAutoCADです。そこで私は…</description>
+      <pubDate>Fri, 18 Dec 2026 01:59:52 GMT</pubDate>
+      <guid isPermaLink="true">https://zenn.dev/hitomi_mep/articles/ifc-python-mep-quantity</guid>
       <category>Web</category>
     </item>
   </channel>
