@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_web.xml</link>
     <description>Web・フロントエンド開発の最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 01:59:52 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 01:56:59 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_web.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>Revitを使わずに、IFCをPythonで読んで設備の部材を数えてみる</title>
-      <link>https://zenn.dev/hitomi_mep/articles/ifc-python-mep-quantity</link>
-      <description>建築設備の設計をしています。積算では、ダクトや配管の長さ、吹出口やバルブの個数を図面から拾います。最近はBIMで設計する案件も増えてきて、「モデルがあるなら数量はそこから出せないのかな」と思うようになりました。 ただ、私はRevitを使ったことがありません。普段の作図はAutoCADです。そこで私は…</description>
-      <pubDate>Fri, 18 Dec 2026 01:59:52 GMT</pubDate>
-      <guid isPermaLink="true">https://zenn.dev/hitomi_mep/articles/ifc-python-mep-quantity</guid>
+      <title>Rustでホットリロードを実現する仕組みを追う</title>
+      <link>https://zenn.dev/uniquevision/articles/e1509097c79e8d</link>
+      <description>Rustのコンパイル時間が長いことは周知の事実となりつつあるところですが、これはRustそのものの設計思想からくるものです。しかし実際に開発をするとなると、コンパイラの遅さは気になるところでしょう。そうなると、全体の再コンパイルを必要としないホットリロードが欲しくなってくる気がします。 Rustでホ…</description>
+      <pubDate>Sat, 19 Dec 2026 01:56:59 GMT</pubDate>
+      <guid isPermaLink="true">https://zenn.dev/uniquevision/articles/e1509097c79e8d</guid>
       <category>Web</category>
     </item>
   </channel>

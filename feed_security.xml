@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_security.xml</link>
     <description>セキュリティの最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 18 Dec 2026 02:00:09 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 01:57:15 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_security.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>「PHP」脆弱性15件を修正 - 5件が「クリティカル」</title>
-      <link>https://www.security-next.com/194396</link>
-      <description>プログラミング言語「PHP」の開発チームは現地時間2026年12月17日、セキュリティアップデートを公開した。</description>
-      <pubDate>Fri, 18 Dec 2026 02:00:09 GMT</pubDate>
-      <guid isPermaLink="true">https://www.security-next.com/194396</guid>
+      <title>米当局、悪用カタログに脆弱性3件を追加 - PingAMやDrupalなど</title>
+      <link>https://www.security-next.com/194458</link>
+      <description>米サイバーセキュリティインフラストラクチャセキュリティ庁（CISA）は、現地時間2026年12月17日、「悪用が確認された脆弱性カタログ（KEV）」に3件の脆弱性を追加した。</description>
+      <pubDate>Sat, 19 Dec 2026 01:57:15 GMT</pubDate>
+      <guid isPermaLink="true">https://www.security-next.com/194458</guid>
       <category>セキュリティ</category>
     </item>
   </channel>
