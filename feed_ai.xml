@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_ai.xml</link>
     <description>AI・機械学習の最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 01:56:59 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 01:44:26 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_ai.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>Google、「Gemini Helium」発表　高速・低コストで複雑なタスクを処理、無料ユーザーにも提供</title>
-      <link>https://www.itmedia.co.jp/news/article/2612/19/2000004199/</link>
-      <description>Googleは、処理速度とコスト効率を重視した新AIモデル「Gemini Helium」を発表した。「Gemini 4 Hydrogen」の後継で、出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速化。料金は入力1.5ドル／出力7.5ドルに据え置き、無料版Geminiアプリでも利用可能…</description>
-      <pubDate>Sat, 19 Dec 2026 01:56:59 GMT</pubDate>
-      <guid isPermaLink="true">https://www.itmedia.co.jp/news/article/2612/19/2000004199/</guid>
+      <title>Google DeepMindのAI安全性研究責任者が退社　「AI版チェルノブイリ」を警告、開発の減速訴え</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/20/2000004210/</link>
+      <description>Google DeepMindでAIの内部動作解明チームを率いてきたニール・ナンダ氏が退社を発表した。AIの高度化に安全性研究や推論過程の監視が追い付かなくなっていると指摘し、「AI版チェルノブイリ」を防ぐため業界全体の開発ペース減速を訴えた。今後はAIリスク評価の非営利組織METRに参加する。</description>
+      <pubDate>Sun, 20 Dec 2026 01:44:26 GMT</pubDate>
+      <guid isPermaLink="true">https://www.itmedia.co.jp/news/article/2612/20/2000004210/</guid>
       <category>AI</category>
     </item>
   </channel>

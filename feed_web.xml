@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_web.xml</link>
     <description>Web・フロントエンド開発の最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 01:56:59 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 01:44:26 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_web.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>Rustでホットリロードを実現する仕組みを追う</title>
-      <link>https://zenn.dev/uniquevision/articles/e1509097c79e8d</link>
-      <description>Rustのコンパイル時間が長いことは周知の事実となりつつあるところですが、これはRustそのものの設計思想からくるものです。しかし実際に開発をするとなると、コンパイラの遅さは気になるところでしょう。そうなると、全体の再コンパイルを必要としないホットリロードが欲しくなってくる気がします。 Rustでホ…</description>
-      <pubDate>Sat, 19 Dec 2026 01:56:59 GMT</pubDate>
-      <guid isPermaLink="true">https://zenn.dev/uniquevision/articles/e1509097c79e8d</guid>
+      <title>Ceph から学ぶストレージ入門</title>
+      <link>https://zenn.dev/r4ynode/articles/ceph-storage-intro</link>
+      <description>皆さんは普段、ストレージを使っているでしょうか。AWS なら、サーバにディスクを付けるなら EBS、複数のサーバでファイルを共有するなら EFS、ファイルを置いておくなら S3。どれも作ればすぐ使えて、ディスクが壊れたときや容量が足りなくなったときのことを、ほとんど気にせずに済みます。 その裏では、…</description>
+      <pubDate>Sun, 20 Dec 2026 01:44:26 GMT</pubDate>
+      <guid isPermaLink="true">https://zenn.dev/r4ynode/articles/ceph-storage-intro</guid>
       <category>Web</category>
     </item>
   </channel>

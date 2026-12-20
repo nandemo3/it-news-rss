@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_backend.xml</link>
     <description>バックエンド・インフラの最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 01:57:15 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 01:44:43 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_backend.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>Node.js 26.15.1、JSON.parseの重大なメモリ破損の脆弱性を修正</title>
-      <link>https://codezine.jp/article/detail/30747</link>
+      <title>MCPの公式Swift SDK「Swift SDK for MCP」、バージョン1.0に</title>
+      <link>https://codezine.jp/article/detail/30743</link>
       <description></description>
-      <pubDate>Sat, 19 Dec 2026 01:57:15 GMT</pubDate>
-      <guid isPermaLink="true">https://codezine.jp/article/detail/30747</guid>
+      <pubDate>Sun, 20 Dec 2026 01:44:43 GMT</pubDate>
+      <guid isPermaLink="true">https://codezine.jp/article/detail/30743</guid>
       <category>バックエンド</category>
     </item>
   </channel>
