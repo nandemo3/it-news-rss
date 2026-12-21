@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_web.xml</link>
     <description>Web・フロントエンド開発の最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 20 Dec 2026 01:44:26 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 01:56:04 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_web.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>Ceph から学ぶストレージ入門</title>
-      <link>https://zenn.dev/r4ynode/articles/ceph-storage-intro</link>
-      <description>皆さんは普段、ストレージを使っているでしょうか。AWS なら、サーバにディスクを付けるなら EBS、複数のサーバでファイルを共有するなら EFS、ファイルを置いておくなら S3。どれも作ればすぐ使えて、ディスクが壊れたときや容量が足りなくなったときのことを、ほとんど気にせずに済みます。 その裏では、…</description>
-      <pubDate>Sun, 20 Dec 2026 01:44:26 GMT</pubDate>
-      <guid isPermaLink="true">https://zenn.dev/r4ynode/articles/ceph-storage-intro</guid>
+      <title>AIによる投資戦略量産から1年、次のテーマは「メタゲームを攻略せよ！！！」になる</title>
+      <link>https://zenn.dev/gamella/articles/f10ffdd5f15d70</link>
+      <description>hippoさんの記事に触発されて、エッセイ記事を書いてみようと思いました。あまり有益なことを書いてないのですが、ご笑覧くださいませ。 マケデコではAIによるトレード戦略量産の時代が来ることをずっと前から発信し続けて、いままで複数回イベントをやってきました。結構覚えている方も多いのではないかと思います…</description>
+      <pubDate>Mon, 21 Dec 2026 01:56:04 GMT</pubDate>
+      <guid isPermaLink="true">https://zenn.dev/gamella/articles/f10ffdd5f15d70</guid>
       <category>Web</category>
     </item>
   </channel>

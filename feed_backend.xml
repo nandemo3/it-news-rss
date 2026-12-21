@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_backend.xml</link>
     <description>バックエンド・インフラの最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 20 Dec 2026 01:44:43 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 01:56:20 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_backend.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>MCPの公式Swift SDK「Swift SDK for MCP」、バージョン1.0に</title>
-      <link>https://codezine.jp/article/detail/30743</link>
-      <description></description>
-      <pubDate>Sun, 20 Dec 2026 01:44:43 GMT</pubDate>
-      <guid isPermaLink="true">https://codezine.jp/article/detail/30743</guid>
+      <title>忙しいプロダクトマネージャーほど、居場所を失う──「10人に500円」から始める蜂須賀大貴氏の「Builder or Die」</title>
+      <link>https://codezine.jp/article/detail/30701</link>
+      <description>プロダクトマネージャーの1日は会議と調整と説明で埋まり、忙しいからこそ、自分の仕事がなくなるとは思いにくい。だが、その忙しさが危機を見えにくくしているとしたらどうだろうか。12月11日にグランフロント大阪（大阪・梅田）で開かれたプロダクトマネージャーカンファレンス2026（pmconf 2026）大…</description>
+      <pubDate>Mon, 21 Dec 2026 01:56:20 GMT</pubDate>
+      <guid isPermaLink="true">https://codezine.jp/article/detail/30701</guid>
       <category>バックエンド</category>
     </item>
   </channel>

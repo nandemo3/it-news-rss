@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_ai.xml</link>
     <description>AI・機械学習の最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 20 Dec 2026 01:44:26 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 01:56:04 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_ai.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>Google DeepMindのAI安全性研究責任者が退社　「AI版チェルノブイリ」を警告、開発の減速訴え</title>
-      <link>https://www.itmedia.co.jp/news/article/2612/20/2000004210/</link>
-      <description>Google DeepMindでAIの内部動作解明チームを率いてきたニール・ナンダ氏が退社を発表した。AIの高度化に安全性研究や推論過程の監視が追い付かなくなっていると指摘し、「AI版チェルノブイリ」を防ぐため業界全体の開発ペース減速を訴えた。今後はAIリスク評価の非営利組織METRに参加する。</description>
-      <pubDate>Sun, 20 Dec 2026 01:44:26 GMT</pubDate>
-      <guid isPermaLink="true">https://www.itmedia.co.jp/news/article/2612/20/2000004210/</guid>
+      <title>Meta、ローカルで動作するAIモデル「Muse Glimmer 1.5」公開　動画入力にも対応</title>
+      <link>https://www.itmedia.co.jp/aiplus/article/2612/21/2000004215/</link>
+      <description>Metaは、ローカルで動作するオープンウェイトのAIモデル「Muse Glimmer 1.5」を公開した。300億パラメータで動画入力や約105万トークンのコンテキストに対応し、400億未満の同種モデルで性能首位を獲得。4ビット量子化版や推論エンジンも用意し、Apache 2.0で商用利用もできる。</description>
+      <pubDate>Mon, 21 Dec 2026 01:56:04 GMT</pubDate>
+      <guid isPermaLink="true">https://www.itmedia.co.jp/aiplus/article/2612/21/2000004215/</guid>
       <category>AI</category>
     </item>
   </channel>
