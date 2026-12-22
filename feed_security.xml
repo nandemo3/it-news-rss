@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_security.xml</link>
     <description>セキュリティの最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 21 Dec 2026 01:56:21 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 03:44:15 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_security.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>Acronis、バックアッププラグインの複数脆弱性を修正 - 一部悪用も</title>
-      <link>https://www.security-next.com/194478</link>
-      <description>Acronisがウェブホスティング環境向けに提供するバックアッププラグインに複数の脆弱性が明らかとなった。少なくとも2件の脆弱性で悪用が確認されている。</description>
-      <pubDate>Mon, 21 Dec 2026 01:56:21 GMT</pubDate>
-      <guid isPermaLink="true">https://www.security-next.com/194478</guid>
+      <title>データウェアハウス製品「Netezza Appliance」で200件超の脆弱性を修正</title>
+      <link>https://www.security-next.com/194507</link>
+      <description>IBMは、データウェアハウス製品「IBM Netezza Appliance」のセキュリティアップデートを公開した。すでに悪用が確認されているサードパーティ製ソフトウェアの脆弱性も含め、200件以上に対応している。</description>
+      <pubDate>Tue, 22 Dec 2026 03:44:15 GMT</pubDate>
+      <guid isPermaLink="true">https://www.security-next.com/194507</guid>
       <category>セキュリティ</category>
     </item>
   </channel>

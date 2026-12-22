@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_ai.xml</link>
     <description>AI・機械学習の最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 21 Dec 2026 01:56:04 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 03:43:58 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_ai.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>Meta、ローカルで動作するAIモデル「Muse Glimmer 1.5」公開　動画入力にも対応</title>
-      <link>https://www.itmedia.co.jp/aiplus/article/2612/21/2000004215/</link>
-      <description>Metaは、ローカルで動作するオープンウェイトのAIモデル「Muse Glimmer 1.5」を公開した。300億パラメータで動画入力や約105万トークンのコンテキストに対応し、400億未満の同種モデルで性能首位を獲得。4ビット量子化版や推論エンジンも用意し、Apache 2.0で商用利用もできる。</description>
-      <pubDate>Mon, 21 Dec 2026 01:56:04 GMT</pubDate>
-      <guid isPermaLink="true">https://www.itmedia.co.jp/aiplus/article/2612/21/2000004215/</guid>
+      <title>AI導入でシステム稼働1年前倒し、コスト約6割減──実録・米保険ブローカー大手Marshの開発プロセス刷新　チームの規模も半分に</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/22/2000004000/</link>
+      <description>大手保険ブローカーのMarshに所属する社員らが発表した論文「Rebuilding an Enterprise Software Development Lifecycle Around Coding Agents: An Industrial Experience Report from the …</description>
+      <pubDate>Tue, 22 Dec 2026 03:43:58 GMT</pubDate>
+      <guid isPermaLink="true">https://www.itmedia.co.jp/news/article/2612/22/2000004000/</guid>
       <category>AI</category>
     </item>
   </channel>
