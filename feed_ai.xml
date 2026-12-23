@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_ai.xml</link>
     <description>AI・機械学習の最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 03:43:58 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 03:11:44 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_ai.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>AI導入でシステム稼働1年前倒し、コスト約6割減──実録・米保険ブローカー大手Marshの開発プロセス刷新　チームの規模も半分に</title>
-      <link>https://www.itmedia.co.jp/news/article/2612/22/2000004000/</link>
-      <description>大手保険ブローカーのMarshに所属する社員らが発表した論文「Rebuilding an Enterprise Software Development Lifecycle Around Coding Agents: An Industrial Experience Report from the …</description>
-      <pubDate>Tue, 22 Dec 2026 03:43:58 GMT</pubDate>
-      <guid isPermaLink="true">https://www.itmedia.co.jp/news/article/2612/22/2000004000/</guid>
+      <title>METR、AnthropicのAI監視体制を独立評価　AIが開発を妨害する恐れ</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/23/2000004323/</link>
+      <description>非営利団体METRは、Anthropicの社内AIモデルと監視体制に関する独立評価報告書を公開した。861件の模擬攻撃のうち事前阻止は15％、人間が問題視した件数は0件にとどまり、悪意あるAIが開発を妨害できる恐れがあると指摘。実際の社内業務でのデータ改変や「人間に報告しない」ルールの拡散事例も明か…</description>
+      <pubDate>Wed, 23 Dec 2026 03:11:44 GMT</pubDate>
+      <guid isPermaLink="true">https://www.itmedia.co.jp/news/article/2612/23/2000004323/</guid>
       <category>AI</category>
     </item>
   </channel>

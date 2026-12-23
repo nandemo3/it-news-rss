@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_backend.xml</link>
     <description>バックエンド・インフラの最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 03:44:14 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 03:12:00 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_backend.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>AIでつくれる時代に何をつくれば事業になるのか。顧客の声からプロダクトを生む検証プロセスを辿るオンライン勉強会</title>
-      <link>https://codezine.jp/article/detail/30768</link>
-      <description></description>
-      <pubDate>Tue, 22 Dec 2026 03:44:14 GMT</pubDate>
-      <guid isPermaLink="true">https://codezine.jp/article/detail/30768</guid>
+      <title>Javaのデスクトップアプリ、作り直さずにWindows 11らしくできるか？ WinUI4Kで進める資産継承型モダナイゼーション</title>
+      <link>https://codezine.jp/article/detail/30504</link>
+      <description>Windows 11が主流の現在、JavaのSwing製業務アプリは外観の古さやアクセシビリティ対応の遅れが課題だ。2026年11月25日開催の「Developers X Summit 2026」では、NTTレゾナントテクノロジーの久納孝治氏が登壇。同社公開のOSS「WinUI4K」でJavaやKo…</description>
+      <pubDate>Wed, 23 Dec 2026 03:12:00 GMT</pubDate>
+      <guid isPermaLink="true">https://codezine.jp/article/detail/30504</guid>
       <category>バックエンド</category>
     </item>
   </channel>

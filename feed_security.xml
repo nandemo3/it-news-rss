@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_security.xml</link>
     <description>セキュリティの最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 03:44:15 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 03:12:01 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_security.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>データウェアハウス製品「Netezza Appliance」で200件超の脆弱性を修正</title>
-      <link>https://www.security-next.com/194507</link>
-      <description>IBMは、データウェアハウス製品「IBM Netezza Appliance」のセキュリティアップデートを公開した。すでに悪用が確認されているサードパーティ製ソフトウェアの脆弱性も含め、200件以上に対応している。</description>
-      <pubDate>Tue, 22 Dec 2026 03:44:15 GMT</pubDate>
-      <guid isPermaLink="true">https://www.security-next.com/194507</guid>
+      <title>「Samba」が今月2度目のセキュ更新 - 深刻な脆弱性など修正</title>
+      <link>https://www.security-next.com/194582</link>
+      <description>ファイル共有ソフトウェア「Samba」の開発チームは、複数の深刻な脆弱性を修正するセキュリティアップデートを公開した。</description>
+      <pubDate>Wed, 23 Dec 2026 03:12:01 GMT</pubDate>
+      <guid isPermaLink="true">https://www.security-next.com/194582</guid>
       <category>セキュリティ</category>
     </item>
   </channel>

@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_web.xml</link>
     <description>Web・フロントエンド開発の最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 03:43:58 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 03:11:44 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_web.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>止まらないプログレスバーの作り方</title>
-      <link>https://zenn.dev/litalico/articles/57dffb4d44dd40</link>
-      <description>この記事は LITALICO Advent Calendar 2026 の記事になります。 長い処理を待っているとき、プログレスバーが動かなくなると「固まった？」と不安になりがちです。UX の面でも、待っている間はバーが進んで見えるほうがよさそうです。UX の指針で知られる Nielsen Norm…</description>
-      <pubDate>Tue, 22 Dec 2026 03:43:58 GMT</pubDate>
-      <guid isPermaLink="true">https://zenn.dev/litalico/articles/57dffb4d44dd40</guid>
+      <title>さようならRails</title>
+      <link>https://zenn.dev/iototaku/articles/deb065a8ddb58a</link>
+      <description>13年間Railsで動かしてきた落し物ドットコムを、Codexに頼んでGoに書き換えた。 全面移行を指示してから本番で動くまでに約2時間半程度しかかからず、画面デザインの軽微な不具合も翌日までに解消された。 Webもバックグラウンド処理も、Fargateの最小構成（0.25 vCPU、512 MiB…</description>
+      <pubDate>Wed, 23 Dec 2026 03:11:44 GMT</pubDate>
+      <guid isPermaLink="true">https://zenn.dev/iototaku/articles/deb065a8ddb58a</guid>
       <category>Web</category>
     </item>
   </channel>
