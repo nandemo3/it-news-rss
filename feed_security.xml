@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_security.xml</link>
     <description>セキュリティの最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 23 Dec 2026 03:12:01 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 03:04:31 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_security.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>「Samba」が今月2度目のセキュ更新 - 深刻な脆弱性など修正</title>
-      <link>https://www.security-next.com/194582</link>
-      <description>ファイル共有ソフトウェア「Samba」の開発チームは、複数の深刻な脆弱性を修正するセキュリティアップデートを公開した。</description>
-      <pubDate>Wed, 23 Dec 2026 03:12:01 GMT</pubDate>
-      <guid isPermaLink="true">https://www.security-next.com/194582</guid>
+      <title>「CatDV Server」などの脆弱性悪用に注意喚起 - 米当局</title>
+      <link>https://www.security-next.com/194644</link>
+      <description>米サイバーセキュリティインフラストラクチャセキュリティ庁（CISA）は、現地時間2026年12月23日、悪用が確認されている4件の脆弱性について注意喚起を行った。</description>
+      <pubDate>Thu, 24 Dec 2026 03:04:31 GMT</pubDate>
+      <guid isPermaLink="true">https://www.security-next.com/194644</guid>
       <category>セキュリティ</category>
     </item>
   </channel>
