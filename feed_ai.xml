@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_ai.xml</link>
     <description>AI・機械学習の最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 24 Dec 2026 03:04:14 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 02:56:13 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_ai.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>Museで確定申告準備も　「写真のレシートを全部登録して」でfreee会計に登録・仕訳</title>
-      <link>https://www.itmedia.co.jp/aiplus/article/2612/24/2000004365/</link>
-      <description>「写真のレシートをfreee会計に登録して」など自然な文章で指示を出すだけで、取引の登録など確定申告に向けた準備を進められる。</description>
-      <pubDate>Thu, 24 Dec 2026 03:04:14 GMT</pubDate>
-      <guid isPermaLink="true">https://www.itmedia.co.jp/aiplus/article/2612/24/2000004365/</guid>
+      <title>Microsoft、AIサイバー攻撃の舞台裏を公開──指示を誤解するAI、叱責する攻撃者</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/25/2000004400/</link>
+      <description>Microsoftは、AIエージェントを用いたサイバー攻撃の実態を、攻撃者の設定不備で露出した会話記録の分析に基づいて公開した。指示を誤解して全額を移し攻撃者に叱責される例や、架空データを返す例を紹介。約16億トークンの推論コストはわずか約30ドルと試算した。</description>
+      <pubDate>Fri, 25 Dec 2026 02:56:13 GMT</pubDate>
+      <guid isPermaLink="true">https://www.itmedia.co.jp/news/article/2612/25/2000004400/</guid>
       <category>AI</category>
     </item>
   </channel>
