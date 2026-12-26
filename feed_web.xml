@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_web.xml</link>
     <description>Web・フロントエンド開発の最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 25 Dec 2026 02:56:14 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 02:49:38 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_web.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>チームビルディングとしての雑談のすすめ</title>
-      <link>https://zenn.dev/gonsee/articles/28b252377563f5</link>
-      <description>これは TimeTree Advent Calendar 2026 の24日目の記事です。 最新恋愛リアリティーショーの紹介、エルデンリングの進捗、フリマで中身のわからないスーファミカセットを買った話、チャリで浜名湖一周、知らないアイドルの生誕祭に行った話、内窓施工の利点… これらはすべて弊社iOS…</description>
-      <pubDate>Fri, 25 Dec 2026 02:56:14 GMT</pubDate>
-      <guid isPermaLink="true">https://zenn.dev/gonsee/articles/28b252377563f5</guid>
+      <title>CI/CD をコツコツ改善したら、半分の時間になった</title>
+      <link>https://zenn.dev/my_vision/articles/2026-ci-improvement</link>
+      <description>MyVision で EM をしている@_necocoaです。日々ゴリゴリ開発しています。 今月のテーマはサブプロジェクトをいかに片手間に AI でやらせておくかでした。 ちょうど CI/CD のフラストレーションがたまってきたので、それらを改善した成果発表です！ システム構成の全体像はこちら。 最…</description>
+      <pubDate>Sat, 26 Dec 2026 02:49:38 GMT</pubDate>
+      <guid isPermaLink="true">https://zenn.dev/my_vision/articles/2026-ci-improvement</guid>
       <category>Web</category>
     </item>
   </channel>
