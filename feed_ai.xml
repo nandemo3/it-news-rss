@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_ai.xml</link>
     <description>AI・機械学習の最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 26 Dec 2026 02:49:38 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 02:21:33 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_ai.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>人間の「逐次承認」がボトルネックに？　AIエージェントの作業を毎回確認する企業でROIが伸びない理由</title>
-      <link>https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html</link>
-      <description>AIエージェントを利用する部門は3分の2に達した一方、承認なしでタスクを完了させているのはわずか17％だ。米ウォートン校らの調査は、人間による過剰なレビューがリターンを弱めていると指摘。強いROIを生む組織に共通する5つの取り組みをまとめた。</description>
-      <pubDate>Sat, 26 Dec 2026 02:49:38 GMT</pubDate>
-      <guid isPermaLink="true">https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html</guid>
+      <title>電通が社内問い合わせをTeamsに一本化　約2.2万人の窓口をAI前提でどう再構築した？</title>
+      <link>https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html</link>
+      <description>電通はAIで社内問い合わせ窓口を一本化した。ITサービスデスクだけで月約3000件の問い合わせがあり、既存ツールのライセンス費用と有人対応の人件費が増えていた。IT、経理、法務、総務の相談を「Microsoft Teams」で受け付け、AIが一次対応する。</description>
+      <pubDate>Sun, 27 Dec 2026 02:21:33 GMT</pubDate>
+      <guid isPermaLink="true">https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html</guid>
       <category>AI</category>
     </item>
   </channel>
