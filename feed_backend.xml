@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_backend.xml</link>
     <description>バックエンド・インフラの最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 27 Dec 2026 02:21:49 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 02:43:41 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_backend.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>Liquid AI、ノートPCやスマホでの生成を最大4.5倍高速化する「LFM3-DFlash2」を公開</title>
-      <link>https://codezine.jp/article/detail/30795</link>
-      <description></description>
-      <pubDate>Sun, 27 Dec 2026 02:21:49 GMT</pubDate>
-      <guid isPermaLink="true">https://codezine.jp/article/detail/30795</guid>
+      <title>2027年1月に開催される注目のITエンジニア向けカンファレンス5選</title>
+      <link>https://codezine.jp/article/detail/30767</link>
+      <description>2027年1月、エンジニアコミュニティが主催する大規模なカンファレンスが多数開催されます。ITエンジニアの皆さんにとって、最新技術や開発トレンドを学び、エンジニアコミュニティの絆を深める絶好の機会です。今回は、その中でも特に注目すべき5つのイベントをご紹介します（※なお、掲載情報は2026年12月2…</description>
+      <pubDate>Mon, 28 Dec 2026 02:43:41 GMT</pubDate>
+      <guid isPermaLink="true">https://codezine.jp/article/detail/30767</guid>
       <category>バックエンド</category>
     </item>
   </channel>

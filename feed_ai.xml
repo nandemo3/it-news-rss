@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_ai.xml</link>
     <description>AI・機械学習の最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 27 Dec 2026 02:21:33 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 02:43:24 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_ai.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>電通が社内問い合わせをTeamsに一本化　約2.2万人の窓口をAI前提でどう再構築した？</title>
-      <link>https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html</link>
-      <description>電通はAIで社内問い合わせ窓口を一本化した。ITサービスデスクだけで月約3000件の問い合わせがあり、既存ツールのライセンス費用と有人対応の人件費が増えていた。IT、経理、法務、総務の相談を「Microsoft Teams」で受け付け、AIが一次対応する。</description>
-      <pubDate>Sun, 27 Dec 2026 02:21:33 GMT</pubDate>
-      <guid isPermaLink="true">https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html</guid>
+      <title>“官僚の徹夜”はなくなるか？　政府職員が使う「国会答弁AI」の実力</title>
+      <link>https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news036.html</link>
+      <description>2027年1月の通常国会で、政府職員向けの「国会答弁作成支援AIアプリ」の本格提供が始まる。NTTドコモビジネスが開発に携わったこのAIアプリケーションは、負担が掛かりがちな答弁作成業務をどう省力化するのか。</description>
+      <pubDate>Mon, 28 Dec 2026 02:43:24 GMT</pubDate>
+      <guid isPermaLink="true">https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news036.html</guid>
       <category>AI</category>
     </item>
   </channel>

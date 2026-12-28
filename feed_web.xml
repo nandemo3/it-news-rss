@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_web.xml</link>
     <description>Web・フロントエンド開発の最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 27 Dec 2026 02:21:33 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 02:43:25 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_web.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>ISTQB の AI 試験はいいぞ。2つの AI 系の試験に合格してみました</title>
-      <link>https://zenn.dev/bun913/articles/8445f7db219f2f</link>
-      <description>こんにちは。特撮熱が爆上がり中のbun913と申します。 私は以前 SDET（Software Development Engineer in Test）として仕事をしていて、今は QA エンジニアとして活動しています。その前は AWS エンジニアやソリューションアーキテクトなど、いろんなことをして…</description>
-      <pubDate>Sun, 27 Dec 2026 02:21:33 GMT</pubDate>
-      <guid isPermaLink="true">https://zenn.dev/bun913/articles/8445f7db219f2f</guid>
+      <title>パスキーだから安全だとは思うなよ</title>
+      <link>https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf</link>
+      <description>この記事は、2026/12/27時点で調査した情報に基づき作成しています。実は半年ほど前にも一度調べたのですが、その時と状況が変わっている部分もありました。 この記事を読むのが数カ月後、数年後であれば、内容を鵜呑みにせずに自分で調べることをお勧めします。 パスキーだから安全と言える世界線になっている…</description>
+      <pubDate>Mon, 28 Dec 2026 02:43:25 GMT</pubDate>
+      <guid isPermaLink="true">https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf</guid>
       <category>Web</category>
     </item>
   </channel>

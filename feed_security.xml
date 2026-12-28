@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_security.xml</link>
     <description>セキュリティの最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 27 Dec 2026 02:21:50 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 02:43:41 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_security.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>Dellのシステム更新管理ツールに深刻な脆弱性 - 修正版を提供</title>
-      <link>https://www.security-next.com/194709</link>
-      <description>Dellが提供するシステム更新管理ツール「Dell System Update」に複数の深刻な脆弱性が明らかとなった。修正版が提供されている。</description>
-      <pubDate>Sun, 27 Dec 2026 02:21:50 GMT</pubDate>
-      <guid isPermaLink="true">https://www.security-next.com/194709</guid>
+      <title>クレカ情報流出時の対応ガイド - 初動の証拠保全を重視</title>
+      <link>https://www.security-next.com/194777</link>
+      <description>日本クレジット協会は、クレジットカード情報が流出した場合や、その疑いが生じた場合における加盟店向けの対応ガイドを公開した。原因究明に向けた証拠保全の重要性を強調するとともに、想定される最大のリスクを考慮した顧客への通知を求めている。</description>
+      <pubDate>Mon, 28 Dec 2026 02:43:41 GMT</pubDate>
+      <guid isPermaLink="true">https://www.security-next.com/194777</guid>
       <category>セキュリティ</category>
     </item>
   </channel>
