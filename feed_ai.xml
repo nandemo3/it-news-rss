@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_ai.xml</link>
     <description>AI・機械学習の最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 28 Dec 2026 02:43:24 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:35:11 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_ai.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>“官僚の徹夜”はなくなるか？　政府職員が使う「国会答弁AI」の実力</title>
-      <link>https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news036.html</link>
-      <description>2027年1月の通常国会で、政府職員向けの「国会答弁作成支援AIアプリ」の本格提供が始まる。NTTドコモビジネスが開発に携わったこのAIアプリケーションは、負担が掛かりがちな答弁作成業務をどう省力化するのか。</description>
-      <pubDate>Mon, 28 Dec 2026 02:43:24 GMT</pubDate>
-      <guid isPermaLink="true">https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news036.html</guid>
+      <title>AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション　資産14倍の例も</title>
+      <link>https://www.itmedia.co.jp/news/article/2612/29/2000004459/</link>
+      <description>中国AlibabaのQwenチームや香港科技大学（HKUST）などに所属する研究者らが発表した論文「E-Commerce Bench: Evaluating LLM Agents on Long-Horizon Autonomous Business Operation」は、AIモデルに1年間のネッ…</description>
+      <pubDate>Tue, 29 Dec 2026 04:35:11 GMT</pubDate>
+      <guid isPermaLink="true">https://www.itmedia.co.jp/news/article/2612/29/2000004459/</guid>
       <category>AI</category>
     </item>
   </channel>

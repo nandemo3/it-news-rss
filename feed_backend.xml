@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_backend.xml</link>
     <description>バックエンド・インフラの最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 28 Dec 2026 02:43:41 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 04:35:27 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_backend.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>2027年1月に開催される注目のITエンジニア向けカンファレンス5選</title>
-      <link>https://codezine.jp/article/detail/30767</link>
-      <description>2027年1月、エンジニアコミュニティが主催する大規模なカンファレンスが多数開催されます。ITエンジニアの皆さんにとって、最新技術や開発トレンドを学び、エンジニアコミュニティの絆を深める絶好の機会です。今回は、その中でも特に注目すべき5つのイベントをご紹介します（※なお、掲載情報は2026年12月2…</description>
-      <pubDate>Mon, 28 Dec 2026 02:43:41 GMT</pubDate>
-      <guid isPermaLink="true">https://codezine.jp/article/detail/30767</guid>
+      <title>AWS Marketplace、販売者の税務管理をAWSパートナーセントラルに集約</title>
+      <link>https://codezine.jp/article/detail/30784</link>
+      <description></description>
+      <pubDate>Tue, 29 Dec 2026 04:35:27 GMT</pubDate>
+      <guid isPermaLink="true">https://codezine.jp/article/detail/30784</guid>
       <category>バックエンド</category>
     </item>
   </channel>
