@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_security.xml</link>
     <description>セキュリティの最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 29 Dec 2026 04:35:27 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 03:21:21 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_security.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>クレカ情報流出時の対応ガイド - 初動の証拠保全を重視</title>
-      <link>https://www.security-next.com/194777</link>
-      <description>日本クレジット協会は、クレジットカード情報が流出した場合や、その疑いが生じた場合における加盟店向けの対応ガイドを公開した。原因究明に向けた証拠保全の重要性を強調するとともに、想定される最大のリスクを考慮した顧客への通知を求めている。</description>
-      <pubDate>Tue, 29 Dec 2026 04:35:27 GMT</pubDate>
-      <guid isPermaLink="true">https://www.security-next.com/194777</guid>
+      <title>米当局、悪用確認の脆弱性3件に注意喚起 - 対応期限は大晦日</title>
+      <link>https://www.security-next.com/194822</link>
+      <description>米サイバーセキュリティインフラストラクチャセキュリティ庁（CISA）は、悪用が確認されている脆弱性3件について注意喚起を行った。</description>
+      <pubDate>Wed, 30 Dec 2026 03:21:21 GMT</pubDate>
+      <guid isPermaLink="true">https://www.security-next.com/194822</guid>
       <category>セキュリティ</category>
     </item>
   </channel>

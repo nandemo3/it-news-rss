@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_backend.xml</link>
     <description>バックエンド・インフラの最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Tue, 29 Dec 2026 04:35:27 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 03:21:20 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_backend.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>AWS Marketplace、販売者の税務管理をAWSパートナーセントラルに集約</title>
-      <link>https://codezine.jp/article/detail/30784</link>
-      <description></description>
-      <pubDate>Tue, 29 Dec 2026 04:35:27 GMT</pubDate>
-      <guid isPermaLink="true">https://codezine.jp/article/detail/30784</guid>
+      <title>【2026年 年間ランキング】AIに実装を任せる時代、エンジニアは何を読んだのか──CodeZine人気記事TOP20</title>
+      <link>https://codezine.jp/article/detail/30798</link>
+      <description>2026年1月1日～12月24日の間に掲載した記事を、CodeZine編集部が独自に点数付けし、ランキング化しました。本稿では、トップ20を発表します。2026年は、どのようなトピックに注目が集まったのでしょうか？</description>
+      <pubDate>Wed, 30 Dec 2026 03:21:20 GMT</pubDate>
+      <guid isPermaLink="true">https://codezine.jp/article/detail/30798</guid>
       <category>バックエンド</category>
     </item>
   </channel>
