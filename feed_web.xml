@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_web.xml</link>
     <description>Web・フロントエンド開発の最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 30 Dec 2026 03:21:04 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 03:30:14 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_web.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>生成AIが発展した現在に5年前の自分がタイムスリップしたときに教えたいこと</title>
-      <link>https://zenn.dev/izm/articles/c3be71d879f65e</link>
-      <description>やあやあ、まさか5年もタイムスリップしちゃうとは驚きますね。 でもまあ、人生何が起きるかわからないので、このメモを見ながらキャッチアップしておくといいです。 これは長くなるので詳細を省くと、自分の代わりに指示を出せばコードを書いてくれる部下が3人ついた感じが今の世の中ってことです。いや、別に僕が出世…</description>
-      <pubDate>Wed, 30 Dec 2026 03:21:04 GMT</pubDate>
-      <guid isPermaLink="true">https://zenn.dev/izm/articles/c3be71d879f65e</guid>
+      <title>自動テストで Cloudflare のチャレンジページをどう扱うか</title>
+      <link>https://zenn.dev/kaptra/articles/e8a33b77c75f9c</link>
+      <description>自分たちが管理しているサイト、または自動テストを実行する許可を得ている環境が対象です。他人のサイトに無断でアクセスする話ではありません。 Turnstile、reCAPTCHA v2 に続く三本目です。 最初にここを整理します。どちらも Cloudflare が出すものですが、仕組みも対処法も違いま…</description>
+      <pubDate>Thu, 31 Dec 2026 03:30:14 GMT</pubDate>
+      <guid isPermaLink="true">https://zenn.dev/kaptra/articles/e8a33b77c75f9c</guid>
       <category>Web</category>
     </item>
   </channel>

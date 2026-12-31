@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_security.xml</link>
     <description>セキュリティの最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 30 Dec 2026 03:21:21 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 03:30:31 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_security.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>米当局、悪用確認の脆弱性3件に注意喚起 - 対応期限は大晦日</title>
-      <link>https://www.security-next.com/194822</link>
-      <description>米サイバーセキュリティインフラストラクチャセキュリティ庁（CISA）は、悪用が確認されている脆弱性3件について注意喚起を行った。</description>
-      <pubDate>Wed, 30 Dec 2026 03:21:21 GMT</pubDate>
-      <guid isPermaLink="true">https://www.security-next.com/194822</guid>
+      <title>脆弱性悪用リストに4件追加、対応期限は元日 - 米当局</title>
+      <link>https://www.security-next.com/194827</link>
+      <description>米当局は現地時間2026年12月29日、「悪用が確認された脆弱性カタログ（KEV）」に4件の脆弱性を追加した。米行政機関の対応期限は2027年1月1日と指定されている。</description>
+      <pubDate>Thu, 31 Dec 2026 03:30:31 GMT</pubDate>
+      <guid isPermaLink="true">https://www.security-next.com/194827</guid>
       <category>セキュリティ</category>
     </item>
   </channel>
