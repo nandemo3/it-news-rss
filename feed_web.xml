@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_web.xml</link>
     <description>Web・フロントエンド開発の最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 03:30:14 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:37:59 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_web.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>自動テストで Cloudflare のチャレンジページをどう扱うか</title>
-      <link>https://zenn.dev/kaptra/articles/e8a33b77c75f9c</link>
-      <description>自分たちが管理しているサイト、または自動テストを実行する許可を得ている環境が対象です。他人のサイトに無断でアクセスする話ではありません。 Turnstile、reCAPTCHA v2 に続く三本目です。 最初にここを整理します。どちらも Cloudflare が出すものですが、仕組みも対処法も違いま…</description>
-      <pubDate>Thu, 31 Dec 2026 03:30:14 GMT</pubDate>
-      <guid isPermaLink="true">https://zenn.dev/kaptra/articles/e8a33b77c75f9c</guid>
+      <title>2027年のエンジニアの生き残り戦略を考えてみた</title>
+      <link>https://zenn.dev/polysoft/articles/9ac1c3b647c6c3</link>
+      <description>こんにちは。雑食系エンジニアの勝又です。 今回は、2026年のフリーランス市場の大幅な縮小と、AIによる開発業務の変化を踏まえて、2027年にエンジニアが生き残っていくための戦略について書いてみたいと思います。 先に結論から述べてしまうと、人間によるレビューが省略できないバックエンドやインフラの高度…</description>
+      <pubDate>Fri, 01 Jan 2027 03:37:59 GMT</pubDate>
+      <guid isPermaLink="true">https://zenn.dev/polysoft/articles/9ac1c3b647c6c3</guid>
       <category>Web</category>
     </item>
   </channel>

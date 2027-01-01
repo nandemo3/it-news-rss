@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_ai.xml</link>
     <description>AI・機械学習の最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Thu, 31 Dec 2026 03:30:14 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:37:59 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_ai.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？　8日間の実験で検証した研究</title>
-      <link>https://www.itmedia.co.jp/news/article/2612/31/2000004461/</link>
-      <description>米ジョージア工科大学やミシガン大学などに所属する研究者らが発表した論文「Learning by Chatting? Investigating the Impact of Generative AI on Information Seeking and Learning」は、AIチャットbotと検索…</description>
-      <pubDate>Thu, 31 Dec 2026 03:30:14 GMT</pubDate>
-      <guid isPermaLink="true">https://www.itmedia.co.jp/news/article/2612/31/2000004461/</guid>
+      <title>図解で分かる「AI変革」のギモン　DXとの違い、情シス任せにしない推進体制――まとめてチェック</title>
+      <link>https://www.itmedia.co.jp/business/articles/2701/01/news005.html</link>
+      <description>AI時代に叫ばれる「AI変革」は、DXとどう違うのでしょうか。情シスに頼らないAI推進体制をどう作ればよいのでしょうか。「AX」のギモンを解説します。</description>
+      <pubDate>Fri, 01 Jan 2027 03:37:59 GMT</pubDate>
+      <guid isPermaLink="true">https://www.itmedia.co.jp/business/articles/2701/01/news005.html</guid>
       <category>AI</category>
     </item>
   </channel>
