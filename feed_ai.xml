@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_ai.xml</link>
     <description>AI・機械学習の最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 01 Jan 2027 03:37:59 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 03:13:01 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_ai.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>図解で分かる「AI変革」のギモン　DXとの違い、情シス任せにしない推進体制――まとめてチェック</title>
-      <link>https://www.itmedia.co.jp/business/articles/2701/01/news005.html</link>
-      <description>AI時代に叫ばれる「AI変革」は、DXとどう違うのでしょうか。情シスに頼らないAI推進体制をどう作ればよいのでしょうか。「AX」のギモンを解説します。</description>
-      <pubDate>Fri, 01 Jan 2027 03:37:59 GMT</pubDate>
-      <guid isPermaLink="true">https://www.itmedia.co.jp/business/articles/2701/01/news005.html</guid>
+      <title>膨らむ“AIコスト“にご用心　「4つの問い」で分かるAI投資の判断軸とは</title>
+      <link>https://www.itmedia.co.jp/business/articles/2701/02/news002.html</link>
+      <description>ビジネスを支えるAIへの投資をどう判断すればよいのか。実は、AI投資は「4つの問い」で整理できる。AIの価値や成果をつぶさない、投資の鍵とは。</description>
+      <pubDate>Sat, 02 Jan 2027 03:13:01 GMT</pubDate>
+      <guid isPermaLink="true">https://www.itmedia.co.jp/business/articles/2701/02/news002.html</guid>
       <category>AI</category>
     </item>
   </channel>

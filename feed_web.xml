@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_web.xml</link>
     <description>Web・フロントエンド開発の最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 01 Jan 2027 03:37:59 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 03:13:02 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_web.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>2027年のエンジニアの生き残り戦略を考えてみた</title>
-      <link>https://zenn.dev/polysoft/articles/9ac1c3b647c6c3</link>
-      <description>こんにちは。雑食系エンジニアの勝又です。 今回は、2026年のフリーランス市場の大幅な縮小と、AIによる開発業務の変化を踏まえて、2027年にエンジニアが生き残っていくための戦略について書いてみたいと思います。 先に結論から述べてしまうと、人間によるレビューが省略できないバックエンドやインフラの高度…</description>
-      <pubDate>Fri, 01 Jan 2027 03:37:59 GMT</pubDate>
-      <guid isPermaLink="true">https://zenn.dev/polysoft/articles/9ac1c3b647c6c3</guid>
+      <title>2027 年は Applied AI と Anything Factory の元年になる</title>
+      <link>https://zenn.dev/riita10069/articles/applied-ai-anything-factory-2027</link>
+      <description>記事の内容は個人の見解であり、所属組織を代表するものではありません。 あけましておめでとうございます。 2027 年もよろしくお願いします。 2026 年のうちに、Software Factory は実際の仕事で使える水準に達しましたね。 もちろん完全無人とはいきませんが、自律的にかなり高いクオリテ…</description>
+      <pubDate>Sat, 02 Jan 2027 03:13:02 GMT</pubDate>
+      <guid isPermaLink="true">https://zenn.dev/riita10069/articles/applied-ai-anything-factory-2027</guid>
       <category>Web</category>
     </item>
   </channel>

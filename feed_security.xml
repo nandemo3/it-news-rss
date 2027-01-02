@@ -5,16 +5,16 @@
     <link>https://nandemo3.github.io/it-news-rss/feed_security.xml</link>
     <description>セキュリティの最新ニュース（自動生成）</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 01 Jan 2027 03:38:17 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 03:13:19 GMT</lastBuildDate>
     <ttl>720</ttl>
     <atom:link href="https://nandemo3.github.io/it-news-rss/feed_security.xml" rel="self" type="application/rss+xml"/>
 
     <item>
-      <title>「PaperCut」や「Trellix」などの脆弱性悪用で注意喚起 - 米当局</title>
-      <link>https://www.security-next.com/194844</link>
-      <description>米サイバーセキュリティインフラストラクチャセキュリティ庁（CISA）は、悪用が確認されている脆弱性8件について注意喚起を行った。4製品が対象でいずれも年明け1月2日を対応期限としており、侵害調査も必要となる。</description>
-      <pubDate>Fri, 01 Jan 2027 03:38:17 GMT</pubDate>
-      <guid isPermaLink="true">https://www.security-next.com/194844</guid>
+      <title>MSP向け管理ソフト「HaloPSA」の脆弱性悪用 - 米当局が注意喚起</title>
+      <link>https://www.security-next.com/194849</link>
+      <description>米サイバーセキュリティインフラストラクチャセキュリティ庁（CISA）は、ITサービス事業者向けの業務管理ソフトウェア「HaloPSA」の脆弱性が悪用されているとして、注意を喚起した。</description>
+      <pubDate>Sat, 02 Jan 2027 03:13:19 GMT</pubDate>
+      <guid isPermaLink="true">https://www.security-next.com/194849</guid>
       <category>セキュリティ</category>
     </item>
   </channel>
